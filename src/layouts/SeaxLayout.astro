@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import SEO from '../components/SEO.astro';
 import VersionManager from '../components/versions/VersionManager.astro';
+import OmnioctoWidget from '../components/OmnioctoWidget.astro';
 
 export interface Props {
 	seoData: {
@@ -77,6 +78,8 @@ const {
 			
 			<VersionManager type="footer" version={footerVersion} lang={lang} />
 		</div>
+		<!-- Omniocto chat widget -->
+		<OmnioctoWidget />
 	</body>
 </html>
 
