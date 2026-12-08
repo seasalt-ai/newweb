@@ -16,6 +16,7 @@ lang: vi
 draft: false
 ---
 
+> **Cập nhật, tháng 12 năm 2026:** SeaVoice for Discord đã được xây dựng lại. Bài viết này mô tả bot cũ và cách bot lưu trữ dữ liệu. Bot mới dùng các lệnh `/seavoice`, âm thanh và bản ghi chỉ đi qua mà không được lưu lại. Xem [hướng dẫn SeaVoice for Discord](https://seameet.ai/vi/desktop-app/wiki/discord/seavoice-for-discord/) và [Chính sách quyền riêng tư của SeaMeet](https://seameet.ai/en/privacy/).
 
 *SeaVoice Discord Bot đã trở nên phổ biến như một trong những lựa chọn tốt nhất để phiên âm giọng nói trong các kênh thoại Discord. Với bản phát hành mới nhất, chúng tôi đang triển khai các cải tiến backend lớn giúp cải thiện độ ổn định của bot và hỗ trợ phát triển trong tương lai.*
 
@@ -51,7 +52,7 @@ Phần lớn bản cập nhật này sẽ không đáng chú ý, nhưng đối v
 Một tính năng sắp ra mắt là cấu hình máy chủ và/hoặc người dùng có thể tùy chỉnh.
 Với cơ sở dữ liệu đã có, điều này sẽ cho phép chúng tôi lưu các tùy chọn trong tương lai, chẳng hạn như bạn có muốn được nhắc nhở rằng một cuộc trò chuyện thoại đang được ghi âm hay không, ai sẽ nhận được liên kết tải xuống bản ghi cuộc gọi hoặc ai muốn từ chối ghi âm.
 
-Bạn có ý tưởng nào muốn được thêm vào bây giờ khi chúng tôi có thể lưu dữ liệu không? Đừng ngần ngại gửi cho chúng tôi một số gợi ý trên [Máy chủ Discord chính thức của SeaVoice](https://discord.gg/dfAYfwBQ)!
+Bạn có ý tưởng nào muốn được thêm vào bây giờ khi chúng tôi có thể lưu dữ liệu không? Đừng ngần ngại gửi cho chúng tôi một số gợi ý trên [Máy chủ Discord chính thức của SeaVoice](https://discord.gg/VgAWg3c7rU)!
 
 <center>
 <iframe src="https://discordapp.com/widget?id=919037515514654721&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
@@ -59,8 +60,8 @@ Bạn có ý tưởng nào muốn được thêm vào bây giờ khi chúng tôi
 
 ## Hãy thử nó!
 
-Và nếu bạn chưa thử bản phát hành mới nhất của SeaVoice Bot, hãy thử ngay! Mời [SeaVoice Discord Bot](https://discord.com/oauth2/authorize?client_id=1001955060210749492&scope=bot) vào máy chủ của bạn.
-Bạn cũng có thể đọc [tài liệu của SeaVoice Bot](https://wiki.seasalt.ai/seavoice/discord/discord-bot/) để xem cách bạn có thể sử dụng bot để phù hợp nhất với nhu cầu của cộng đồng mình.
+Và nếu bạn chưa thử bản phát hành mới nhất của SeaVoice Bot, hãy thử ngay! Mời [SeaVoice Discord Bot](https://discord.com/oauth2/authorize?client_id=1001955060210749492&permissions=1084416&scope=bot%20applications.commands) vào máy chủ của bạn.
+Bạn cũng có thể đọc [tài liệu của SeaVoice Bot](https://seameet.ai/vi/desktop-app/wiki/discord/seavoice-for-discord/) để xem cách bạn có thể sử dụng bot để phù hợp nhất với nhu cầu của cộng đồng mình.
 
 Hãy theo dõi để biết một số cập nhật thú vị sắp tới!
 

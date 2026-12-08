@@ -15,11 +15,13 @@ lang: ro
 draft: false
 ---
 
+> **Actualizare, decembrie 2026:** SeaVoice for Discord a fost refăcut. În loc de subtitrări live și înregistrări, acum publică în canal o transcriere și un rezumat la finalul apelului. Acest studiu de caz descrie vechiul bot. Consultați [ghidul SeaVoice for Discord](https://seameet.ai/ro/desktop-app/wiki/discord/seavoice-for-discord/).
+
 *După lansarea SeaVoice, unul dintre cele mai rapide și precise boți Text-to-Speech (TTS) și Speech-to-Text (STT) de pe Discord, am vrut să înțelegem cum interacționau de fapt utilizatorii cu serviciile. În acest blog, vom discuta descoperirile noastre după ce am revizuit câteva săptămâni de date reale de la utilizatori speech-to-text.*
 
 # SeaVoice: Un Bot TTS și STT pentru Discord
 
-Discord, fiind o platformă utilizată în primul rând pentru o combinație de chat vocal și text, este un teren de testare excelent pentru serviciile de inteligență artificială audio și procesarea limbajului natural. Am implementat botul SeaVoice, echipat cu comenzi TTS și STT, pe Discord în august 2022. Pentru a afla mai multe despre cum funcționează botul sau pentru a viziona o scurtă demonstrație video, puteți vizita [Wiki-ul Botului SeaVoice](https://wiki.seasalt.ai/seavoice/discord/1-intro-discord-bot/). În noiembrie al aceluiași an, am lansat o nouă versiune cu îmbunătățiri majore de backend (așa cum este detaliat în postarea noastră de blog: [Botul Discord SeaVoice: Îmbunătățiri Backend și Stabilitate](https://seasalt.ai/blog/27-seavoice-discord-backend-improvements/)) care ne permite să înregistrăm date anonimizate despre modul în care utilizatorii interacționează cu botul SeaVoice. În blogul nostru recent ([Studiu de Caz al Botului TTS Discord](https://seasalt.ai/blog/29-discord-tts-case-study/)) am analizat o lună de date de la utilizatorii comenzii TTS. Ca o continuare, în această postare, vom arunca o privire la aproximativ 3 săptămâni de date de la utilizatorii speech-to-text.
+Discord, fiind o platformă utilizată în primul rând pentru o combinație de chat vocal și text, este un teren de testare excelent pentru serviciile de inteligență artificială audio și procesarea limbajului natural. Am implementat botul SeaVoice, echipat cu comenzi TTS și STT, pe Discord în august 2022. Pentru a afla mai multe despre cum funcționează botul sau pentru a viziona o scurtă demonstrație video, puteți vizita [Wiki-ul Botului SeaVoice](https://seameet.ai/ro/desktop-app/wiki/discord/seavoice-for-discord/). În noiembrie al aceluiași an, am lansat o nouă versiune cu îmbunătățiri majore de backend (așa cum este detaliat în postarea noastră de blog: [Botul Discord SeaVoice: Îmbunătățiri Backend și Stabilitate](https://seasalt.ai/blog/27-seavoice-discord-backend-improvements/)) care ne permite să înregistrăm date anonimizate despre modul în care utilizatorii interacționează cu botul SeaVoice. În blogul nostru recent ([Studiu de Caz al Botului TTS Discord](https://seasalt.ai/blog/29-discord-tts-case-study/)) am analizat o lună de date de la utilizatorii comenzii TTS. Ca o continuare, în această postare, vom arunca o privire la aproximativ 3 săptămâni de date de la utilizatorii speech-to-text.
 
 ## Utilizarea STT SeaVoice
 
@@ -173,7 +175,7 @@ Sperăm că aceste funcționalități planificate ne vor permite să continuăm 
 
 Vă mulțumim pentru interesul acordat botului nostru Discord și mulțumim utilizatorilor noștri pentru sprijinul continuu! Puteți afla mai multe despre produsul nostru STT pe [pagina de pornire SeaVoice Speech-to-Text](https://suite.seasalt.ai/tts). Pentru o demonstrație individuală a oricăruia dintre produsele noastre AI vocale, completați [formularul de programare a demonstrației](https://calendar.app.google/GcdRQv1DVoiDaoCT6).
 
-Dacă nu ați încercat încă botul SeaVoice, puteți afla mai multe despre botul nostru și îl puteți adăuga la serverul dvs. pe [Wiki-ul Botului SeaVoice Discord](https://wiki.seasalt.ai/seavoice/discord/1-intro-discord-bot/). Nu ezitați să vă alăturați [serverului oficial Discord SeaVoice](https://discord.gg/dfAYfwBQ).
+Dacă nu ați încercat încă botul SeaVoice, puteți afla mai multe despre botul nostru și îl puteți adăuga la serverul dvs. pe [Wiki-ul Botului SeaVoice Discord](https://seameet.ai/ro/desktop-app/wiki/discord/seavoice-for-discord/). Nu ezitați să vă alăturați [serverului oficial Discord SeaVoice](https://discord.gg/VgAWg3c7rU).
 
 <center>
 <iframe src="https://discordapp.com/widget?id=919037515514654721&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>

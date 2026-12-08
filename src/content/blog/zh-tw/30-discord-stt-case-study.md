@@ -13,11 +13,13 @@ lang: zh-tw
 draft: false
 ---
 
+> **2026 年 12 月更新:** SeaVoice for Discord 已全面重建。新版不再提供即時字幕與錄音，而是在通話結束時於頻道中貼出逐字稿與摘要。本案例研究介紹的是舊版機器人。請參閱[SeaVoice for Discord 使用指南](https://seameet.ai/zh-TW/desktop-app/wiki/discord/seavoice-for-discord/)。
+
 *在 Discord 上推出 SeaVoice（最快、最準確的文字轉語音和語音轉文字機器人之一）後，我們想了解用戶實際如何與服務互動。在這篇部落格中，我們將討論我們在審查了數週的真實語音轉文字用戶數據後的發現。*
 
 # SeaVoice：一個文字轉語音和語音轉文字的 Discord 機器人
 
-Discord 作為一個主要用於音訊和文字聊天組合的平台，是語音智慧和自然語言處理服務的絕佳測試場。我們於 2022 年 8 月在 Discord 上部署了 SeaVoice 機器人，該機器人配備了文字轉語音和語音轉文字命令。要了解有關機器人工作原理的更多資訊或觀看簡短的影片演示，您可以訪問 [SeaVoice 機器人維基](https://wiki.seasalt.ai/seavoice/discord/1-intro-discord-bot/)。同年 11 月，我們發布了一個新版本，其中包含顯著的後端改進（如我們的部落格文章中所述：[SeaVoice Discord 機器人：後端和穩定性改進](https://seasalt.ai/blog/27-seavoice-discord-backend-improvements/)），這使我們能夠記錄用戶如何與 SeaVoice 機器人互動的匿名數據。在我們的上一篇部落格（[TTS Discord 機器人案例研究](https://seasalt.ai/blog/29-discord-tts-case-study/)）中，我們分析了文字轉語音命令的 1 個月用戶數據。作為後續，在這篇文章中，我們將查看大約 3 週的語音轉文字用戶數據。
+Discord 作為一個主要用於音訊和文字聊天組合的平台，是語音智慧和自然語言處理服務的絕佳測試場。我們於 2022 年 8 月在 Discord 上部署了 SeaVoice 機器人，該機器人配備了文字轉語音和語音轉文字命令。要了解有關機器人工作原理的更多資訊或觀看簡短的影片演示，您可以訪問 [SeaVoice 機器人維基](https://seameet.ai/zh-TW/desktop-app/wiki/discord/seavoice-for-discord/)。同年 11 月，我們發布了一個新版本，其中包含顯著的後端改進（如我們的部落格文章中所述：[SeaVoice Discord 機器人：後端和穩定性改進](https://seasalt.ai/blog/27-seavoice-discord-backend-improvements/)），這使我們能夠記錄用戶如何與 SeaVoice 機器人互動的匿名數據。在我們的上一篇部落格（[TTS Discord 機器人案例研究](https://seasalt.ai/blog/29-discord-tts-case-study/)）中，我們分析了文字轉語音命令的 1 個月用戶數據。作為後續，在這篇文章中，我們將查看大約 3 週的語音轉文字用戶數據。
 
 ## SeaVoice STT 使用情況
 
@@ -171,7 +173,7 @@ __*用戶在使用 STT 時正在做什麼：*__
 
 感謝您對我們的 Discord 機器人的興趣，也感謝我們的用戶一直以來的支持！您可以在我們的 [SeaVoice 語音轉文本主頁](https://suite.seasalt.ai/tts)上了解有關我們 STT 產品的更多信息。要獲得我們任何語音智能產品的一對一演示，請填寫 [預訂演示表](https://calendar.app.google/GcdRQv1DVoiDaoCT6)。
 
-如果您還沒有嘗試過 SeaVoice 機器人，您可以從 [SeaVoice Discord 機器人維基](https://wiki.seasalt.ai/seavoice/discord/1-intro-discord-bot/)了解更多關於我們的機器人並將其添加到您的伺服器。也歡迎加入我們的 [官方 SeaVoice Discord 伺服器](https://discord.gg/dfAYfwBQ)。
+如果您還沒有嘗試過 SeaVoice 機器人，您可以從 [SeaVoice Discord 機器人維基](https://seameet.ai/zh-TW/desktop-app/wiki/discord/seavoice-for-discord/)了解更多關於我們的機器人並將其添加到您的伺服器。也歡迎加入我們的 [官方 SeaVoice Discord 伺服器](https://discord.gg/VgAWg3c7rU)。
 
 <center>
 <iframe src="https://discordapp.com/widget?id=919037515514654721&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>

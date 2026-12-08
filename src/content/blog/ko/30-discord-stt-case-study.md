@@ -14,11 +14,13 @@ lang: ko
 draft: false
 ---
 
+> **2026년 12월 업데이트:** SeaVoice for Discord가 새로 만들어졌습니다. 실시간 자막과 녹음 대신, 통화가 끝나면 채널에 대화 기록과 요약을 게시합니다. 이 사례 연구는 이전 봇에 관한 것입니다. [SeaVoice for Discord 가이드](https://seameet.ai/ko/desktop-app/wiki/discord/seavoice-for-discord/)를 참고하세요.
+
 *Discord에서 가장 빠르고 정확한 텍스트-음성 및 음성-텍스트 봇 중 하나인 SeaVoice를 출시한 후, 우리는 사용자들이 실제로 서비스와 어떻게 상호 작용하는지 이해하고 싶었습니다. 이 블로그에서는 몇 주간의 실제 음성-텍스트 사용자 데이터를 검토한 후 우리의 발견을 논의할 것입니다.*
 
 # SeaVoice: 텍스트-음성 및 음성-텍스트 Discord 봇
 
-Discord는 주로 오디오 및 텍스트 기반 채팅의 조합에 사용되는 플랫폼으로, 음성 지능 및 자연어 처리 서비스에 대한 환상적인 테스트 장소입니다. 우리는 텍스트-음성 및 음성-텍스트 명령이 장착된 SeaVoice 봇을 2022년 8월에 Discord에 배포했습니다. 봇이 작동하는 방식에 대해 자세히 알아보거나 짧은 비디오 데모를 보려면 [SeaVoice 봇 위키](https://wiki.seasalt.ai/seavoice/discord/1-intro-discord-bot/)를 방문할 수 있습니다. 같은 해 11월, 우리는 사용자가 SeaVoice 봇과 어떻게 상호 작용하는지에 대한 익명 데이터를 기록할 수 있도록 하는 중요한 백엔드 개선 사항(블로그 게시물: [SeaVoice Discord 봇: 백엔드 및 안정성 개선](https://seasalt.ai/blog/27-seavoice-discord-backend-improvements/)에 설명됨)이 포함된 새 버전을 출시했습니다. 지난 블로그([TTS Discord 봇 사례 연구](https://seasalt.ai/blog/29-discord-tts-case-study/))에서는 텍스트-음성 명령에서 1개월간의 사용자 데이터를 분석했습니다. 후속 조치로, 이 게시물에서는 약 3주간의 음성-텍스트 사용자 데이터를 살펴볼 것입니다.
+Discord는 주로 오디오 및 텍스트 기반 채팅의 조합에 사용되는 플랫폼으로, 음성 지능 및 자연어 처리 서비스에 대한 환상적인 테스트 장소입니다. 우리는 텍스트-음성 및 음성-텍스트 명령이 장착된 SeaVoice 봇을 2022년 8월에 Discord에 배포했습니다. 봇이 작동하는 방식에 대해 자세히 알아보거나 짧은 비디오 데모를 보려면 [SeaVoice 봇 위키](https://seameet.ai/ko/desktop-app/wiki/discord/seavoice-for-discord/)를 방문할 수 있습니다. 같은 해 11월, 우리는 사용자가 SeaVoice 봇과 어떻게 상호 작용하는지에 대한 익명 데이터를 기록할 수 있도록 하는 중요한 백엔드 개선 사항(블로그 게시물: [SeaVoice Discord 봇: 백엔드 및 안정성 개선](https://seasalt.ai/blog/27-seavoice-discord-backend-improvements/)에 설명됨)이 포함된 새 버전을 출시했습니다. 지난 블로그([TTS Discord 봇 사례 연구](https://seasalt.ai/blog/29-discord-tts-case-study/))에서는 텍스트-음성 명령에서 1개월간의 사용자 데이터를 분석했습니다. 후속 조치로, 이 게시물에서는 약 3주간의 음성-텍스트 사용자 데이터를 살펴볼 것입니다.
 
 ## SeaVoice STT 사용량
 
@@ -172,7 +174,7 @@ AI 개발은 윤리적 딜레마의 홍수에 둘러싸여 있습니다. 우리�
 
 저희 Discord 봇에 관심을 가져주셔서 감사드리며, 지속적인 지원을 해주시는 사용자 여러분께 감사드립니다! STT 제품에 대한 자세한 내용은 [SeaVoice 음성-텍스트 홈페이지](https://suite.seasalt.ai/tts)에서 확인할 수 있습니다. 음성 지능 제품에 대한 일대일 데모를 원하시면 [데모 예약 양식](https://calendar.app.google/GcdRQv1DVoiDaoCT6)을 작성하십시오.
 
-아직 SeaVoice 봇을 사용해보지 않았다면, [SeaVoice Discord 봇 위키](https://wiki.seasalt.ai/seavoice/discord/1-intro-discord-bot/)에서 봇에 대해 자세히 알아보고 서버에 추가할 수 있습니다. 또한 [공식 SeaVoice Discord 서버](https://discord.gg/dfAYfwBQ)에 자유롭게 참여하십시오.
+아직 SeaVoice 봇을 사용해보지 않았다면, [SeaVoice Discord 봇 위키](https://seameet.ai/ko/desktop-app/wiki/discord/seavoice-for-discord/)에서 봇에 대해 자세히 알아보고 서버에 추가할 수 있습니다. 또한 [공식 SeaVoice Discord 서버](https://discord.gg/VgAWg3c7rU)에 자유롭게 참여하십시오.
 
 <center>
 <iframe src="https://discordapp.com/widget?id=919037515514654721&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>

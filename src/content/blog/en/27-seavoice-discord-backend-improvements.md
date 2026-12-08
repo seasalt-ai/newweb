@@ -15,6 +15,7 @@ lang: en
 draft: false
 ---
 
+> **Update, December 2026:** SeaVoice for Discord has been rebuilt. This post describes the old bot and how it stored data. The new bot uses `/seavoice` commands, and audio and transcripts pass through it without being kept. See the [SeaVoice for Discord guide](https://seameet.ai/en/desktop-app/wiki/discord/seavoice-for-discord/) and the [SeaMeet Privacy Policy](https://seameet.ai/en/privacy/).
 
 *The SeaVoice Discord Bot has been gaining popularity as one of the best options for transcribing speech in Discord voice channels. With the newest release, we're launching massive backend improvements which improve bot stability and aid with future development.*
 
@@ -58,7 +59,7 @@ One feature on the horizon is customizable server and/or user configurations.
 With the database in place, this will allow us to save preferences in the future, such as whether you want to be reminded a voice chat is being recorded, who receives the download link to a call transcription, or who wants to opt-out of being recorded.
 
 
-Have any ideas you would like to see added now that we can save data? Feel free to shoot us some suggestions over on [Official SeaVoice Discord Server](https://discord.gg/dfAYfwBQ)!
+Have any ideas you would like to see added now that we can save data? Feel free to shoot us some suggestions over on [Official SeaVoice Discord Server](https://discord.gg/VgAWg3c7rU)!
 
 <center>
 <iframe src="https://discordapp.com/widget?id=919037515514654721&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
@@ -66,8 +67,8 @@ Have any ideas you would like to see added now that we can save data? Feel free 
 
 ## Try it out!
 
-Any if you haven't tried out the latest release of the SeaVoice Bot yet, go give it a try! Invite the [SeaVoice Discord Bot](https://discord.com/oauth2/authorize?client_id=1001955060210749492&scope=bot) to your server.
-Feel free to read up on the [SeaVoice Bot documentation](https://wiki.seasalt.ai/seavoice/discord/discord-bot/) as well to see how you can use the bot to best fit your community's needs.
+Any if you haven't tried out the latest release of the SeaVoice Bot yet, go give it a try! Invite the [SeaVoice Discord Bot](https://discord.com/oauth2/authorize?client_id=1001955060210749492&permissions=1084416&scope=bot%20applications.commands) to your server.
+Feel free to read up on the [SeaVoice Bot documentation](https://seameet.ai/en/desktop-app/wiki/discord/seavoice-for-discord/) as well to see how you can use the bot to best fit your community's needs.
 
 
 Stay tuned for some exciting updates coming down the pipeline!

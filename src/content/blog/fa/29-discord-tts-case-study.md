@@ -16,6 +16,7 @@ lang: fa
 draft: false
 ---
 
+> **به‌روزرسانی، دسامبر ۲۰۲۶:** SeaVoice for Discord از نو ساخته شده و دیگر تبدیل متن به گفتار ندارد. این مطالعهٔ موردی ربات قدیمی را شرح می‌دهد. برای کارهایی که امروز انجام می‌دهد [راهنمای SeaVoice for Discord](https://seameet.ai/fa/desktop-app/wiki/discord/seavoice-for-discord/) را ببینید.
 
 *پس از راه‌اندازی SeaVoice، یکی از سریع‌ترین و دقیق‌ترین ربات‌های تبدیل متن به گفتار و گفتار به متن در Discord، ما می‌خواستیم بفهمیم که کاربران واقعاً چگونه با این خدمات تعامل دارند. در این وبلاگ، ما یافته‌های خود را پس از بررسی چندین ماه از داده‌های واقعی کاربران تبدیل متن به گفتار مورد بحث قرار خواهیم داد.*
 
@@ -23,7 +24,7 @@ draft: false
 
 Discord، به عنوان پلتفرمی که عمدتاً برای ترکیبی از چت صوتی و متنی استفاده می‌شود، یک زمین آزمایش فوق‌العاده برای خدمات هوش صوتی و پردازش زبان طبیعی است.
 ما ربات SeaVoice را که مجهز به دستورات تبدیل متن به گفتار و گفتار به متن بود، در آگوست 2022 در Discord مستقر کردیم.
-برای کسب اطلاعات بیشتر در مورد نحوه عملکرد ربات، یا مشاهده یک ویدیوی کوتاه، می‌توانید از [ویکی ربات Discord SeaVoice](https://wiki.seasalt.ai/seavoice/discord/6-community/) بازدید کنید.
+برای کسب اطلاعات بیشتر در مورد نحوه عملکرد ربات، یا مشاهده یک ویدیوی کوتاه، می‌توانید از [ویکی ربات Discord SeaVoice](https://seameet.ai/fa/desktop-app/wiki/discord/seavoice-for-discord/) بازدید کنید.
 در نوامبر همان سال، ما نسخه جدیدی را با بهبودهای قابل توجه در بک‌اند منتشر کردیم (همانطور که در پست وبلاگ قبلی ما توضیح داده شد: [ربات Discord SeaVoice: بهبودهای بک‌اند و پایداری](https://seasalt.ai/blog/27-seavoice-discord-backend-improvements/)) که به ما امکان می‌دهد داده‌های ناشناس را در مورد نحوه تعامل کاربران با ربات SeaVoice ثبت کنیم.
 در این وبلاگ، ما به داده‌های کاربران یک ماه از دستور تبدیل متن به گفتار نگاه خواهیم کرد.
 
@@ -165,7 +166,7 @@ __*چرا صحبت نمی‌کنی؟*__
 
 از علاقه شما به ربات Discord و پروژه‌های هوش صوتی ما متشکریم! می‌توانید اطلاعات بیشتری در مورد محصول STT ما در [صفحه اصلی تبدیل گفتار به متن](https://suite.seasalt.ai/tts) ما کسب کنید. برای یک دمو یک به یک از هر یک از محصولات هوش صوتی ما، [فرم رزرو دمو](https://calendar.app.google/GcdRQv1DVoiDaoCT6) را پر کنید.
 
-در بخش Discord، می‌توانید اطلاعات بیشتری در مورد ربات ما کسب کنید و آن را از [ویکی ربات Discord SeaVoice](https://wiki.seasalt.ai/seavoice/discord/6-community/) به سرور خود اضافه کنید. همچنین می‌توانید به [سرور رسمی Discord SeaVoice](https://discord.gg/dfAYfwBQ) ما بپیوندید.
+در بخش Discord، می‌توانید اطلاعات بیشتری در مورد ربات ما کسب کنید و آن را از [ویکی ربات Discord SeaVoice](https://seameet.ai/fa/desktop-app/wiki/discord/seavoice-for-discord/) به سرور خود اضافه کنید. همچنین می‌توانید به [سرور رسمی Discord SeaVoice](https://discord.gg/VgAWg3c7rU) ما بپیوندید.
 
 <center>
 <iframe src="https://discordapp.com/widget?id=919037515514654721&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>

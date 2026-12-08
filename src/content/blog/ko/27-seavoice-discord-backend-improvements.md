@@ -15,6 +15,7 @@ lang: ko
 draft: false
 ---
 
+> **2026년 12월 업데이트:** SeaVoice for Discord가 새로 만들어졌습니다. 이 글은 이전 봇과 그 데이터 저장 방식을 설명합니다. 새 봇은 `/seavoice` 명령어를 사용하며, 오디오와 대화 기록은 저장되지 않고 거쳐 가기만 합니다. [SeaVoice for Discord 가이드](https://seameet.ai/ko/desktop-app/wiki/discord/seavoice-for-discord/)와 [SeaMeet 개인정보 처리방침](https://seameet.ai/en/privacy/)을 참고하세요.
 
 *SeaVoice Discord Bot은 Discord 음성 채널에서 음성을 전사하는 데 가장 좋은 옵션 중 하나로 인기를 얻고 있습니다. 최신 릴리스를 통해 봇 안정성을 개선하고 향후 개발을 지원하는 대규모 백엔드 개선을 시작합니다.*
 
@@ -50,7 +51,7 @@ draft: false
 다가오는 기능 중 하나는 사용자 정의 가능한 서버 및/또는 사용자 구성입니다.
 데이터베이스가 구축되면, 음성 채팅이 녹음되고 있다는 알림을 받을지 여부, 통화 전사 다운로드 링크를 누가 받을지, 또는 누가 녹음되지 않기를 원하는지 등과 같은 기본 설정을 저장할 수 있게 될 것입니다.
 
-이제 데이터를 저장할 수 있게 되었으니 추가하고 싶은 아이디어가 있으신가요? [공식 SeaVoice Discord 서버](https://discord.gg/dfAYfwBQ)에 제안을 보내주세요!
+이제 데이터를 저장할 수 있게 되었으니 추가하고 싶은 아이디어가 있으신가요? [공식 SeaVoice Discord 서버](https://discord.gg/VgAWg3c7rU)에 제안을 보내주세요!
 
 <center>
 <iframe src="https://discordapp.com/widget?id=919037515514654721&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
@@ -58,8 +59,8 @@ draft: false
 
 ## 직접 사용해보세요!
 
-아직 SeaVoice Bot의 최신 릴리스를 사용해보지 않았다면, 지금 바로 사용해보세요! [SeaVoice Discord Bot](https://discord.com/oauth2/authorize?client_id=1001955060210749492&scope=bot)을 서버에 초대하세요.
-또한 [SeaVoice Bot 문서](https://wiki.seasalt.ai/seavoice/discord/discord-bot/)를 읽고 봇을 사용하여 커뮤니티의 요구 사항에 가장 잘 맞도록 사용하는 방법을 확인하세요.
+아직 SeaVoice Bot의 최신 릴리스를 사용해보지 않았다면, 지금 바로 사용해보세요! [SeaVoice Discord Bot](https://discord.com/oauth2/authorize?client_id=1001955060210749492&permissions=1084416&scope=bot%20applications.commands)을 서버에 초대하세요.
+또한 [SeaVoice Bot 문서](https://seameet.ai/ko/desktop-app/wiki/discord/seavoice-for-discord/)를 읽고 봇을 사용하여 커뮤니티의 요구 사항에 가장 잘 맞도록 사용하는 방법을 확인하세요.
 
 곧 출시될 흥미로운 업데이트를 기대해주세요!
 

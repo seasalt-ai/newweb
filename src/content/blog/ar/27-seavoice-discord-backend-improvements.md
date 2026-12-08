@@ -16,6 +16,7 @@ lang: ar
 draft: false
 ---
 
+> **تحديث، ديسمبر 2026:** أُعيد بناء SeaVoice for Discord بالكامل. يصف هذا المقال البوت القديم وطريقة تخزينه للبيانات. يستخدم البوت الجديد أوامر `/seavoice`، ويمر الصوت والنصوص المكتوبة عبره دون الاحتفاظ بها. راجع [دليل SeaVoice for Discord](https://seameet.ai/ar/desktop-app/wiki/discord/seavoice-for-discord/) و[سياسة الخصوصية في SeaMeet](https://seameet.ai/en/privacy/).
 
 *اكتسب روبوت SeaVoice Discord شعبية كأحد أفضل الخيارات لنسخ الكلام في قنوات Discord الصوتية. مع أحدث إصدار، نطلق تحسينات هائلة في الواجهة الخلفية تعمل على تحسين استقرار الروبوت وتساعد في التطوير المستقبلي.*
 
@@ -51,7 +52,7 @@ draft: false
 إحدى الميزات القادمة هي التكوينات القابلة للتخصيص للخادم و/أو المستخدم.
 مع وجود قاعدة البيانات، سيسمح لنا ذلك بحفظ التفضيلات في المستقبل، مثل ما إذا كنت تريد تذكيرك بأن الدردشة الصوتية يتم تسجيلها، أو من يتلقى رابط التنزيل لنسخ المكالمة، أو من يريد إلغاء التسجيل.
 
-هل لديك أي أفكار ترغب في إضافتها الآن بعد أن أصبح بإمكاننا حفظ البيانات؟ لا تتردد في إرسال بعض الاقتراحات إلينا عبر [خادم SeaVoice Discord الرسمي](https://discord.gg/dfAYfwBQ)!
+هل لديك أي أفكار ترغب في إضافتها الآن بعد أن أصبح بإمكاننا حفظ البيانات؟ لا تتردد في إرسال بعض الاقتراحات إلينا عبر [خادم SeaVoice Discord الرسمي](https://discord.gg/VgAWg3c7rU)!
 
 <center>
 <iframe src="https://discordapp.com/widget?id=919037515514654721&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
@@ -59,8 +60,8 @@ draft: false
 
 ## جربه!
 
-وإذا لم تكن قد جربت أحدث إصدار من روبوت SeaVoice بعد، فجربه! ادعُ [روبوت SeaVoice Discord](https://discord.com/oauth2/authorize?client_id=1001955060210749492&scope=bot) إلى خادمك.
-لا تتردد في قراءة [وثائق روبوت SeaVoice](https://wiki.seasalt.ai/seavoice/discord/discord-bot/) أيضًا لمعرفة كيفية استخدام الروبوت ليناسب احتياجات مجتمعك على أفضل وجه.
+وإذا لم تكن قد جربت أحدث إصدار من روبوت SeaVoice بعد، فجربه! ادعُ [روبوت SeaVoice Discord](https://discord.com/oauth2/authorize?client_id=1001955060210749492&permissions=1084416&scope=bot%20applications.commands) إلى خادمك.
+لا تتردد في قراءة [وثائق روبوت SeaVoice](https://seameet.ai/ar/desktop-app/wiki/discord/seavoice-for-discord/) أيضًا لمعرفة كيفية استخدام الروبوت ليناسب احتياجات مجتمعك على أفضل وجه.
 
 ترقبوا بعض التحديثات المثيرة القادمة!
 

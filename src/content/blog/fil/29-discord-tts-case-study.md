@@ -16,6 +16,7 @@ lang: fil
 draft: false
 ---
 
+> **Update, Disyembre 2026:** Binuo muli ang SeaVoice for Discord at wala na itong text-to-speech. Inilalarawan ng case study na ito ang lumang bot. Tingnan ang [gabay sa SeaVoice for Discord](https://seameet.ai/fil/desktop-app/wiki/discord/seavoice-for-discord/) para sa ginagawa nito ngayon.
 
 *Pagkatapos ilunsad ang SeaVoice, isa sa pinakamabilis at pinakatumpak na text-to-speech at speech-to-text bot sa Discord, nais naming maunawaan kung paano aktwal na nakikipag-ugnayan ang mga user sa mga serbisyo. Sa blog na ito, tatalakayin namin ang aming mga natuklasan pagkatapos suriin ang ilang buwan ng tunay na data ng user ng text-to-speech.*
 
@@ -23,7 +24,7 @@ draft: false
 
 Ang Discord, bilang isang platform na pangunahing ginagamit para sa kombinasyon ng audio at text-based na pakikipag-chat, ay isang kamangha-manghang lugar ng pagsubok para sa voice intelligence at natural language processing services.
 Ipinatupad namin ang SeaVoice Bot, na nilagyan ng mga command na text-to-speech at speech-to-text, sa Discord noong Agosto 2022.
-Upang matuto nang higit pa tungkol sa kung paano gumagana ang bot, o makakita ng maikling video demo, maaari mong bisitahin ang [SeaVoice Discord Bot Wiki](https://wiki.seasalt.ai/seavoice/discord/6-community/).
+Upang matuto nang higit pa tungkol sa kung paano gumagana ang bot, o makakita ng maikling video demo, maaari mong bisitahin ang [SeaVoice Discord Bot Wiki](https://seameet.ai/fil/desktop-app/wiki/discord/seavoice-for-discord/).
 Noong Nobyembre ng parehong taon, naglabas kami ng bagong bersyon na may makabuluhang pagpapabuti sa backend (tulad ng inilarawan sa aming nakaraang blog post: [SeaVoice Discord Bot: Mga Pagpapabuti sa Backend at Stability](https://seasalt.ai/blog/27-seavoice-discord-backend-improvements/)) na nagpapahintulot sa amin na mag-record ng anonymous na data kung paano nakikipag-ugnayan ang mga user sa SeaVoice bot.
 Sa blog na ito, titingnan namin ang 1 buwan ng data ng user mula sa command na text-to-speech.
 
@@ -165,7 +166,7 @@ Gayunpaman, nararamdaman ng kumpanya ang obligasyon na patuloy na isaalang-alang
 
 Salamat sa iyong interes sa aming Discord Bot at mga proyek ng Voice Intelligence! Maaari kang matuto nang higit pa tungkol sa aming produkto ng STT sa aming [Speech-to-Text Homepage](https://suite.seasalt.ai/tts). Para sa isang one-on-one demo ng alinman sa aming mga produkto ng Voice Intelligence, punan ang [Book a Demo Form](https://calendar.app.google/GcdRQv1DVoiDaoCT6).
 
-Sa panig ng Discord, maaari kang matuto nang higit pa tungkol sa aming bot at idagdag ito sa iyong server mula sa [SeaVoice Discord Bot Wiki](https://wiki.seasalt.ai/seavoice/discord/6-community/). Huwag mag-atubiling sumali sa aming [Opisyal na SeaVoice Discord Server](https://discord.gg/dfAYfwBQ).
+Sa panig ng Discord, maaari kang matuto nang higit pa tungkol sa aming bot at idagdag ito sa iyong server mula sa [SeaVoice Discord Bot Wiki](https://seameet.ai/fil/desktop-app/wiki/discord/seavoice-for-discord/). Huwag mag-atubiling sumali sa aming [Opisyal na SeaVoice Discord Server](https://discord.gg/VgAWg3c7rU).
 
 <center>
 <iframe src="https://discordapp.com/widget?id=919037515514654721&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>

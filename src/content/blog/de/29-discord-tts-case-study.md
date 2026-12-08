@@ -16,6 +16,7 @@ lang: de
 draft: false
 ---
 
+> **Update, Dezember 2026:** SeaVoice for Discord wurde neu entwickelt und bietet keine Sprachausgabe mehr. Diese Fallstudie beschreibt den alten Bot. Was er heute kann, steht in der [Anleitung zu SeaVoice for Discord](https://seameet.ai/de/desktop-app/wiki/discord/seavoice-for-discord/).
 
 *Nach der Einführung von SeaVoice, einem der schnellsten und genauesten Text-to-Speech- und Speech-to-Text-Bots auf Discord, wollten wir verstehen, wie Benutzer tatsächlich mit den Diensten interagieren. In diesem Blog werden wir unsere Erkenntnisse nach der Überprüfung mehrerer Monate realer Text-to-Speech-Benutzerdaten diskutieren.*
 
@@ -23,7 +24,7 @@ draft: false
 
 Discord, als Plattform, die hauptsächlich für eine Kombination aus Audio- und Text-basiertem Chat verwendet wird, ist ein fantastisches Testgelände für Sprachintelligenz- und natürliche Sprachverarbeitungsdienste.
 Wir haben den SeaVoice Bot, ausgestattet mit Text-to-Speech- und Speech-to-Text-Befehlen, im August 2022 auf Discord bereitgestellt.
-Um mehr darüber zu erfahren, wie der Bot funktioniert, oder ein kurzes Video-Demo zu sehen, können Sie das [SeaVoice Discord Bot Wiki](https://wiki.seasalt.ai/seavoice/discord/6-community/) besuchen.
+Um mehr darüber zu erfahren, wie der Bot funktioniert, oder ein kurzes Video-Demo zu sehen, können Sie das [SeaVoice Discord Bot Wiki](https://seameet.ai/de/desktop-app/wiki/discord/seavoice-for-discord/) besuchen.
 Im November desselben Jahres haben wir eine neue Version mit signifikanten Backend-Verbesserungen veröffentlicht (wie in unserem vorherigen Blogbeitrag beschrieben: [SeaVoice Discord Bot: Backend- & Stabilitätsverbesserungen](https://seasalt.ai/blog/27-seavoice-discord-backend-improvements/)), die es uns ermöglichen, anonyme Daten darüber aufzuzeichnen, wie Benutzer mit dem SeaVoice Bot interagieren.
 In diesem Blog werden wir uns 1 Monat Benutzerdaten vom Text-to-Speech-Befehl ansehen.
 
@@ -165,7 +166,7 @@ Das Unternehmen fühlt sich jedoch verpflichtet, diese Probleme kontinuierlich z
 
 Vielen Dank für Ihr Interesse an unserem Discord Bot und unseren Voice Intelligence-Projekten! Weitere Informationen zu unserem STT-Produkt finden Sie auf unserer [Speech-to-Text-Homepage](https://suite.seasalt.ai/tts). Für eine persönliche Demo unserer Voice Intelligence-Produkte füllen Sie das [Demo-Buchungsformular](https://calendar.app.google/GcdRQv1DVoiDaoCT6) aus.
 
-Auf der Discord-Seite können Sie mehr über unseren Bot erfahren und ihn Ihrem Server hinzufügen, indem Sie das [SeaVoice Discord Bot Wiki](https://wiki.seasalt.ai/seavoice/discord/6-community/) besuchen. Treten Sie auch gerne unserem [offiziellen SeaVoice Discord Server](https://discord.gg/dfAYfwBQ) bei.
+Auf der Discord-Seite können Sie mehr über unseren Bot erfahren und ihn Ihrem Server hinzufügen, indem Sie das [SeaVoice Discord Bot Wiki](https://seameet.ai/de/desktop-app/wiki/discord/seavoice-for-discord/) besuchen. Treten Sie auch gerne unserem [offiziellen SeaVoice Discord Server](https://discord.gg/VgAWg3c7rU) bei.
 
 <center>
 <iframe src="https://discordapp.com/widget?id=919037515514654721&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>

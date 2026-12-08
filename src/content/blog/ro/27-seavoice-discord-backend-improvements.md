@@ -17,6 +17,8 @@ lang: ro
 draft: false
 ---
 
+> **Actualizare, decembrie 2026:** SeaVoice for Discord a fost refăcut. Această postare descrie vechiul bot și modul în care stoca datele. Noul bot folosește comenzile `/seavoice`, iar sunetul și transcrierile trec prin el fără să fie păstrate. Consultați [ghidul SeaVoice for Discord](https://seameet.ai/ro/desktop-app/wiki/discord/seavoice-for-discord/) și [Politica de confidențialitate SeaMeet](https://seameet.ai/en/privacy/).
+
 *Botul Discord SeaVoice a câștigat popularitate ca una dintre cele mai bune opțiuni pentru transcrierea vorbirii în canalele vocale Discord. Cu cea mai nouă versiune, lansăm îmbunătățiri masive la nivel de backend care îmbunătățesc stabilitatea botului și ajută la dezvoltarea viitoare.*
 
 # SeaVoice își amintește: Baza de date online!
@@ -59,7 +61,7 @@ O funcție la orizont este configurarea personalizabilă a serverului și/sau a 
 Cu baza de date în loc, acest lucru ne va permite să salvăm preferințele în viitor, cum ar fi dacă doriți să vi se reamintească că un chat vocal este înregistrat, cine primește linkul de descărcare a unei transcrieri de apel sau cine dorește să renunțe la înregistrare.
 
 
-Aveți idei pe care ați dori să le vedeți adăugate acum că putem salva date? Nu ezitați să ne trimiteți câteva sugestii pe [Serverul oficial Discord SeaVoice](https://discord.gg/dfAYfwBQ)!
+Aveți idei pe care ați dori să le vedeți adăugate acum că putem salva date? Nu ezitați să ne trimiteți câteva sugestii pe [Serverul oficial Discord SeaVoice](https://discord.gg/VgAWg3c7rU)!
 
 <center>
 <iframe src="https://discordapp.com/widget?id=919037515514654721&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
@@ -67,8 +69,8 @@ Aveți idei pe care ați dori să le vedeți adăugate acum că putem salva date
 
 ## Încercați-l!
 
-Și dacă nu ați încercat încă cea mai recentă versiune a botului SeaVoice, încercați-o! Invitați [Botul Discord SeaVoice](https://discord.com/oauth2/authorize?client_id=1001955060210749492&scope=bot) pe serverul dvs.
-Nu ezitați să citiți și [documentația botului SeaVoice](https://wiki.seasalt.ai/seavoice/discord/discord-bot/) pentru a vedea cum puteți utiliza botul pentru a se potrivi cel mai bine nevoilor comunității dvs.
+Și dacă nu ați încercat încă cea mai recentă versiune a botului SeaVoice, încercați-o! Invitați [Botul Discord SeaVoice](https://discord.com/oauth2/authorize?client_id=1001955060210749492&permissions=1084416&scope=bot%20applications.commands) pe serverul dvs.
+Nu ezitați să citiți și [documentația botului SeaVoice](https://seameet.ai/ro/desktop-app/wiki/discord/seavoice-for-discord/) pentru a vedea cum puteți utiliza botul pentru a se potrivi cel mai bine nevoilor comunității dvs.
 
 
 Rămâneți pe fază pentru câteva actualizări interesante care urmează să apară!

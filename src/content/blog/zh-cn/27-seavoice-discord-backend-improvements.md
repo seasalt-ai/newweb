@@ -15,6 +15,7 @@ lang: zh-cn
 draft: false
 ---
 
+> **2026 年 12 月更新:** SeaVoice for Discord 已全面重建。本文介绍的是旧版机器人及其数据存储方式。新版机器人使用 `/seavoice` 指令，音频和文字记录只会经过、不会被保存。请参阅[SeaVoice for Discord 使用指南](https://seameet.ai/zh-CN/desktop-app/wiki/discord/seavoice-for-discord/)和[SeaMeet 隐私政策](https://seameet.ai/en/privacy/)。
 
 *SeaVoice Discord Bot 作为 Discord 语音频道中语音转录的最佳选择之一，越来越受欢迎。随着最新版本的发布，我们正在推出大规模的后端改进，这将提高机器人稳定性并有助于未来的开发。*
 
@@ -50,7 +51,7 @@ draft: false
 即将推出的一个功能是可自定义的服务器和/或用户配置。
 有了数据库，这将使我们能够在未来保存偏好设置，例如您是否希望收到语音聊天正在录音的提醒，谁会收到通话转录的下载链接，或者谁希望选择不被录音。
 
-现在我们可以保存数据了，您有什么想法想添加吗？请随时通过 [SeaVoice Discord 官方服务器](https://discord.gg/dfAYfwBQ) 向我们提出建议！
+现在我们可以保存数据了，您有什么想法想添加吗？请随时通过 [SeaVoice Discord 官方服务器](https://discord.gg/VgAWg3c7rU) 向我们提出建议！
 
 <center>
 <iframe src="https://discordapp.com/widget?id=919037515514654721&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
@@ -58,8 +59,8 @@ draft: false
 
 ## 试一试！
 
-如果您还没有尝试过 SeaVoice Bot 的最新版本，那就去试试吧！邀请 [SeaVoice Discord Bot](https://discord.com/oauth2/authorize?client_id=1001955060210749492&scope=bot) 到您的服务器。
-也请随意阅读 [SeaVoice Bot 文档](https://wiki.seasalt.ai/seavoice/discord/discord-bot/)，了解如何最好地使用机器人以满足您社区的需求。
+如果您还没有尝试过 SeaVoice Bot 的最新版本，那就去试试吧！邀请 [SeaVoice Discord Bot](https://discord.com/oauth2/authorize?client_id=1001955060210749492&permissions=1084416&scope=bot%20applications.commands) 到您的服务器。
+也请随意阅读 [SeaVoice Bot 文档](https://seameet.ai/zh-CN/desktop-app/wiki/discord/seavoice-for-discord/)，了解如何最好地使用机器人以满足您社区的需求。
 
 敬请期待即将推出的一些激动人心的更新！
 

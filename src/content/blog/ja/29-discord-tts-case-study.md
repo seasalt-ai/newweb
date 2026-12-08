@@ -14,6 +14,7 @@ lang: ja
 draft: false
 ---
 
+> **2026年12月更新:** SeaVoice for Discord は全面的に作り直され、テキスト読み上げ機能は提供していません。このケーススタディは旧ボットについてのものです。現在の機能は[SeaVoice for Discord ガイド](https://seameet.ai/ja/desktop-app/wiki/discord/seavoice-for-discord/)をご覧ください。
 
 *Discordで最速かつ最も正確なテキスト読み上げおよび音声認識ボットの1つであるSeaVoiceをリリースした後、ユーザーが実際にサービスとどのようにやり取りしているかを理解したいと考えました。このブログでは、数ヶ月間の実際のテキスト読み上げユーザーデータをレビューした後の調査結果を議論します。*
 
@@ -21,7 +22,7 @@ draft: false
 
 Discordは、主に音声とテキストベースのチャットを組み合わせたプラットフォームであり、音声インテリジェンスと自然言語処理サービスの素晴らしいテストグラウンドです。
 私たちは2022年8月に、テキスト読み上げと音声認識コマンドを備えたSeaVoice BotをDiscordに展開しました。
-ボットの仕組みについて詳しく知りたい場合、または短いビデオデモを見たい場合は、[SeaVoice Discord Bot Wiki](https://wiki.seasalt.ai/seavoice/discord/6-community/)をご覧ください。
+ボットの仕組みについて詳しく知りたい場合、または短いビデオデモを見たい場合は、[SeaVoice Discord Bot Wiki](https://seameet.ai/ja/desktop-app/wiki/discord/seavoice-for-discord/)をご覧ください。
 同年11月には、大幅なバックエンド改善（以前のブログ投稿：[SeaVoice Discord Bot：バックエンドと安定性の改善](https://seasalt.ai/blog/27-seavoice-discord-backend-improvements/)で説明）を施した新バージョンをリリースしました。これにより、ユーザーがSeaVoiceボットとどのようにやり取りしているかに関する匿名データを記録できるようになりました。
 このブログでは、テキスト読み上げコマンドからの1ヶ月間のユーザーデータを見ていきます。
 
@@ -163,7 +164,7 @@ TTSのログでは、私が知っているすべての罵り言葉（そして�
 
 当社のDiscord Botおよび音声インテリジェンスプロジェクトにご興味をお持ちいただきありがとうございます！当社のSTT製品の詳細については、[音声認識ホームページ](https://suite.seasalt.ai/tts)をご覧ください。当社の音声インテリジェンス製品のいずれかの1対1デモについては、[デモ予約フォーム](https://calendar.app.google/GcdRQv1DVoiDaoCT6)にご記入ください。
 
-Discord側では、[SeaVoice Discord Bot Wiki](https://wiki.seasalt.ai/seavoice/discord/6-community/)から当社のボットについて詳しく知り、サーバーに追加できます。また、[公式SeaVoice Discordサーバー](https://discord.gg/dfAYfwBQ)への参加もお気軽にご検討ください。
+Discord側では、[SeaVoice Discord Bot Wiki](https://seameet.ai/ja/desktop-app/wiki/discord/seavoice-for-discord/)から当社のボットについて詳しく知り、サーバーに追加できます。また、[公式SeaVoice Discordサーバー](https://discord.gg/VgAWg3c7rU)への参加もお気軽にご検討ください。
 
 <center>
 <iframe src="https://discordapp.com/widget?id=919037515514654721&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>

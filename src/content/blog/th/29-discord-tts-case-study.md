@@ -15,6 +15,7 @@ lang: th
 draft: false
 ---
 
+> **อัปเดต ธันวาคม 2026:** SeaVoice for Discord ได้รับการสร้างใหม่ทั้งหมดและไม่มีฟีเจอร์แปลงข้อความเป็นเสียงอีกต่อไป กรณีศึกษานี้อธิบายบอตรุ่นเก่า ดูสิ่งที่บอตทำได้ในปัจจุบันได้ที่[คู่มือ SeaVoice for Discord](https://seameet.ai/th/desktop-app/wiki/discord/seavoice-for-discord/)
 
 *หลังจากเปิดตัว SeaVoice ซึ่งเป็นหนึ่งในบอท text-to-speech และ speech-to-text ที่เร็วและแม่นยำที่สุดบน Discord เราต้องการทำความเข้าใจว่าผู้ใช้โต้ตอบกับบริการอย่างไร ในบล็อกนี้ เราจะมาพูดถึงสิ่งที่เราค้นพบหลังจากตรวจสอบข้อมูลผู้ใช้ text-to-speech จริงเป็นเวลาหลายเดือน*
 
@@ -22,7 +23,7 @@ draft: false
 
 Discord ซึ่งเป็นแพลตฟอร์มที่ใช้เป็นหลักสำหรับการรวมการแชทด้วยเสียงและข้อความ เป็นสนามทดสอบที่ยอดเยี่ยมสำหรับบริการปัญญาเสียงและการประมวลผลภาษาธรรมชาติ
 เราได้ปรับใช้ SeaVoice Bot ซึ่งมีคำสั่ง text-to-speech และ speech-to-text ไปยัง Discord ในเดือนสิงหาคม 2022
-หากต้องการเรียนรู้เพิ่มเติมเกี่ยวกับวิธีการทำงานของบอท หรือดูวิดีโอสาธิตสั้นๆ คุณสามารถเยี่ยมชม [SeaVoice Discord Bot Wiki](https://wiki.seasalt.ai/seavoice/discord/6-community/) ได้
+หากต้องการเรียนรู้เพิ่มเติมเกี่ยวกับวิธีการทำงานของบอท หรือดูวิดีโอสาธิตสั้นๆ คุณสามารถเยี่ยมชม [SeaVoice Discord Bot Wiki](https://seameet.ai/th/desktop-app/wiki/discord/seavoice-for-discord/) ได้
 ในเดือนพฤศจิกายนของปีเดียวกัน เราได้เปิดตัวเวอร์ชันใหม่พร้อมการปรับปรุงแบ็กเอนด์ที่สำคัญ (ตามที่อธิบายไว้ในบล็อกโพสต์ก่อนหน้าของเรา: [SeaVoice Discord Bot: การปรับปรุงแบ็กเอนด์และความเสถียร](https://seasalt.ai/blog/27-seavoice-discord-backend-improvements/)) ที่ช่วยให้เราสามารถบันทึกข้อมูลที่ไม่ระบุชื่อเกี่ยวกับวิธีที่ผู้ใช้โต้ตอบกับบอท SeaVoice ได้
 ในบล็อกนี้ เราจะมาดูข้อมูลผู้ใช้ 1 เดือนจากคำสั่ง text-to-speech
 
@@ -164,7 +165,7 @@ __*ทำไมคุณไม่พูด?*__
 
 ขอขอบคุณที่ให้ความสนใจในโครงการ Discord Bot และ Voice Intelligence ของเรา! คุณสามารถเรียนรู้เพิ่มเติมเกี่ยวกับผลิตภัณฑ์ STT ของเราได้ที่ [หน้าแรก Speech-to-Text](https://suite.seasalt.ai/tts) ของเรา สำหรับการสาธิตแบบตัวต่อตัวของผลิตภัณฑ์ Voice Intelligence ของเรา โปรดกรอก [แบบฟอร์มจองการสาธิต](https://calendar.app.google/GcdRQv1DVoiDaoCT6)
 
-ในส่วนของ Discord คุณสามารถเรียนรู้เพิ่มเติมเกี่ยวกับบอทของเราและเพิ่มไปยังเซิร์ฟเวอร์ของคุณได้จาก [SeaVoice Discord Bot Wiki](https://wiki.seasalt.ai/seavoice/discord/6-community/) นอกจากนี้ อย่าลังเลที่จะเข้าร่วม [เซิร์ฟเวอร์ Discord SeaVoice อย่างเป็นทางการ](https://discord.gg/dfAYfwBQ) ของเรา
+ในส่วนของ Discord คุณสามารถเรียนรู้เพิ่มเติมเกี่ยวกับบอทของเราและเพิ่มไปยังเซิร์ฟเวอร์ของคุณได้จาก [SeaVoice Discord Bot Wiki](https://seameet.ai/th/desktop-app/wiki/discord/seavoice-for-discord/) นอกจากนี้ อย่าลังเลที่จะเข้าร่วม [เซิร์ฟเวอร์ Discord SeaVoice อย่างเป็นทางการ](https://discord.gg/VgAWg3c7rU) ของเรา
 
 <center>
 <iframe src="https://discordapp.com/widget?id=919037515514654721&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>

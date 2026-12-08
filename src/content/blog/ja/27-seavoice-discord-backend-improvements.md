@@ -15,6 +15,7 @@ lang: ja
 draft: false
 ---
 
+> **2026年12月更新:** SeaVoice for Discord は全面的に作り直されました。この記事は旧ボットとそのデータ保存方法について説明しています。新しいボットは `/seavoice` コマンドを使い、音声と文字起こしは保存されずに通過するだけです。[SeaVoice for Discord ガイド](https://seameet.ai/ja/desktop-app/wiki/discord/seavoice-for-discord/)と[SeaMeet プライバシーポリシー](https://seameet.ai/en/privacy/)をご覧ください。
 
 *SeaVoice Discord Botは、Discordのボイスチャンネルで音声を文字起こしするための最良の選択肢の1つとして人気を集めています。最新リリースでは、ボットの安定性を向上させ、将来の開発を支援する大規模なバックエンド改善を開始します。*
 
@@ -50,7 +51,7 @@ draft: false
 今後の機能の1つは、カスタマイズ可能なサーバーおよび/またはユーザー設定です。
 データベースが導入されたことで、将来的には、ボイスチャットが録音されていることを通知するかどうか、通話の文字起こしへのダウンロードリンクを誰が受け取るか、または録音をオプトアウトしたい人が誰かなど、設定を保存できるようになります。
 
-データを保存できるようになった今、追加してほしいアイデアはありますか？[公式SeaVoice Discordサーバー](https://discord.gg/dfAYfwBQ)までお気軽にご提案ください！
+データを保存できるようになった今、追加してほしいアイデアはありますか？[公式SeaVoice Discordサーバー](https://discord.gg/VgAWg3c7rU)までお気軽にご提案ください！
 
 <center>
 <iframe src="https://discordapp.com/widget?id=919037515514654721&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
@@ -58,8 +59,8 @@ draft: false
 
 ## 試してみてください！
 
-まだSeaVoice Botの最新リリースを試していない方は、ぜひ試してみてください！[SeaVoice Discord Bot](https://discord.com/oauth2/authorize?client_id=1001955060210749492&scope=bot)をあなたのサーバーに招待してください。
-また、[SeaVoice Botのドキュメント](https://wiki.seasalt.ai/seavoice/discord/discord-bot/)も読んで、コミュニティのニーズに最適な方法でボットを使用する方法を確認してください。
+まだSeaVoice Botの最新リリースを試していない方は、ぜひ試してみてください！[SeaVoice Discord Bot](https://discord.com/oauth2/authorize?client_id=1001955060210749492&permissions=1084416&scope=bot%20applications.commands)をあなたのサーバーに招待してください。
+また、[SeaVoice Botのドキュメント](https://seameet.ai/ja/desktop-app/wiki/discord/seavoice-for-discord/)も読んで、コミュニティのニーズに最適な方法でボットを使用する方法を確認してください。
 
 今後のエキサイティングなアップデートにご期待ください！
 

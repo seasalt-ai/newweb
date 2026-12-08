@@ -15,6 +15,7 @@ lang: ko
 draft: false
 ---
 
+> **2026년 12월 업데이트:** SeaVoice for Discord가 새로 만들어졌으며 더 이상 텍스트 음성 변환을 제공하지 않습니다. 이 사례 연구는 이전 봇에 관한 것입니다. 현재 기능은 [SeaVoice for Discord 가이드](https://seameet.ai/ko/desktop-app/wiki/discord/seavoice-for-discord/)를 참고하세요.
 
 *디스코드에서 가장 빠르고 정확한 텍스트 음성 변환 및 음성 텍스트 변환 봇 중 하나인 SeaVoice를 출시한 후, 우리는 사용자들이 실제로 서비스와 어떻게 상호 작용하는지 이해하고 싶었습니다. 이 블로그에서는 몇 달간의 실제 텍스트 음성 변환 사용자 데이터를 검토한 후 우리의 발견을 논의할 것입니다.*
 
@@ -22,7 +23,7 @@ draft: false
 
 디스코드는 주로 오디오 및 텍스트 기반 채팅을 결합하여 사용되는 플랫폼으로, 음성 지능 및 자연어 처리 서비스에 대한 환상적인 테스트 장입니다.
 우리는 2022년 8월에 텍스트 음성 변환 및 음성 텍스트 변환 명령을 갖춘 SeaVoice 봇을 디스코드에 배포했습니다.
-봇 작동 방식에 대해 자세히 알아보거나 짧은 비디오 데모를 보려면 [SeaVoice 디스코드 봇 위키](https://wiki.seasalt.ai/seavoice/discord/6-community/)를 방문하십시오.
+봇 작동 방식에 대해 자세히 알아보거나 짧은 비디오 데모를 보려면 [SeaVoice 디스코드 봇 위키](https://seameet.ai/ko/desktop-app/wiki/discord/seavoice-for-discord/)를 방문하십시오.
 같은 해 11월, 우리는 이전 블로그 게시물([SeaVoice 디스코드 봇: 백엔드 및 안정성 개선](https://seasalt.ai/blog/27-seavoice-discord-backend-improvements/))에서 설명한 바와 같이 중요한 백엔드 개선 사항이 포함된 새 버전을 출시하여 사용자가 SeaVoice 봇과 어떻게 상호 작용하는지에 대한 익명 데이터를 기록할 수 있게 했습니다.
 이 블로그에서는 텍스트 음성 변환 명령에서 1개월간의 사용자 데이터를 살펴보겠습니다.
 
@@ -164,7 +165,7 @@ TTS 로그에서 제가 아는 모든 욕설(그리고 아마도 이전에 들�
 
 저희 디스코드 봇 및 음성 지능 프로젝트에 관심을 가져주셔서 감사합니다! STT 제품에 대한 자세한 내용은 [음성 텍스트 변환 홈페이지](https://suite.seasalt.ai/tts)에서 확인할 수 있습니다. 음성 지능 제품 중 하나에 대한 일대일 데모를 원하시면 [데모 예약 양식](https://calendar.app.google/GcdRQv1DVoiDaoCT6)을 작성하십시오.
 
-디스코드 측에서는 [SeaVoice 디스코드 봇 위키](https://wiki.seasalt.ai/seavoice/discord/6-community/)에서 저희 봇에 대해 자세히 알아보고 서버에 추가할 수 있습니다. 또한 [공식 SeaVoice 디스코드 서버](https://discord.gg/dfAYfwBQ)에 자유롭게 참여하십시오.
+디스코드 측에서는 [SeaVoice 디스코드 봇 위키](https://seameet.ai/ko/desktop-app/wiki/discord/seavoice-for-discord/)에서 저희 봇에 대해 자세히 알아보고 서버에 추가할 수 있습니다. 또한 [공식 SeaVoice 디스코드 서버](https://discord.gg/VgAWg3c7rU)에 자유롭게 참여하십시오.
 
 <center>
 <iframe src="https://discordapp.com/widget?id=919037515514654721&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>

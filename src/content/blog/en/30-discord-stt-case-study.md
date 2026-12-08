@@ -14,11 +14,13 @@ lang: en
 draft: false
 ---
 
+> **Update, December 2026:** SeaVoice for Discord has been rebuilt. Instead of live captions and recordings, it now posts a transcript and a summary in the channel when the call ends. This case study describes the old bot. See the [SeaVoice for Discord guide](https://seameet.ai/en/desktop-app/wiki/discord/seavoice-for-discord/).
+
 *After launching SeaVoice, one of the fastest and most accurate text-to-speech and speech-to-text bots on Discord, we wanted to understand how users were actually interacting with the services. In this blog we’ll discuss our findings after reviewing several weeks of real speech-to-text user data.*
 
 # SeaVoice: A Text-to-Speech & Speech-to-Text Discord Bot
 
-Discord, being a platform primarily used for a combination of audio and text-based chatting, is a fantastic testing ground for voice intelligence and natural language processing services. We deployed the SeaVoice Bot, equipped with text-to-speech and speech-to-text commands, to Discord in August of 2022. To learn more about how the bot works, or see a short video demo, you can visit the [SeaVoice Bot wiki](https://wiki.seasalt.ai/seavoice/discord/1-intro-discord-bot/). In November of the same year, we released a new version with significant backend improvements (as described in our blog post: [SeaVoice Discord Bot: Backend & Stability Improvements](https://seasalt.ai/blog/27-seavoice-discord-backend-improvements/)) that allow us to record anonymous data on how users are interacting with the SeaVoice bot. In our last blog ([TTS Discord Bot Case Study](https://seasalt.ai/blog/29-discord-tts-case-study/)) we analyzed 1 month of user data from the text-to-speech command. As a follow up, in this post we’ll be taking a look at about 3 weeks worth of speech-to-text user data.
+Discord, being a platform primarily used for a combination of audio and text-based chatting, is a fantastic testing ground for voice intelligence and natural language processing services. We deployed the SeaVoice Bot, equipped with text-to-speech and speech-to-text commands, to Discord in August of 2022. To learn more about how the bot works, or see a short video demo, you can visit the [SeaVoice Bot wiki](https://seameet.ai/en/desktop-app/wiki/discord/seavoice-for-discord/). In November of the same year, we released a new version with significant backend improvements (as described in our blog post: [SeaVoice Discord Bot: Backend & Stability Improvements](https://seasalt.ai/blog/27-seavoice-discord-backend-improvements/)) that allow us to record anonymous data on how users are interacting with the SeaVoice bot. In our last blog ([TTS Discord Bot Case Study](https://seasalt.ai/blog/29-discord-tts-case-study/)) we analyzed 1 month of user data from the text-to-speech command. As a follow up, in this post we’ll be taking a look at about 3 weeks worth of speech-to-text user data.
 
 ## SeaVoice STT Usage
 
@@ -172,7 +174,7 @@ We hope that these planned features will allow us to continue making voice chann
 
 Thank you for your interest in our Discord Bot and thanks to our users for your continued support! You can learn more about our STT product on our [SeaVoice Speech-to-Text Homepage](https://suite.seasalt.ai/tts). For a one-on-one demo of any of our Voice Intelligence products, fill out the [Book a Demo Form](https://calendar.app.google/GcdRQv1DVoiDaoCT6).
 
-If you haven’t tried out the SeaVoice bot yet, you can learn more about our bot and add it to your server from the [SeaVoice Discord Bot Wiki](https://wiki.seasalt.ai/seavoice/discord/1-intro-discord-bot/). Also feel free to join our [Official SeaVoice Discord Server](https://discord.gg/dfAYfwBQ).
+If you haven’t tried out the SeaVoice bot yet, you can learn more about our bot and add it to your server from the [SeaVoice Discord Bot Wiki](https://seameet.ai/en/desktop-app/wiki/discord/seavoice-for-discord/). Also feel free to join our [Official SeaVoice Discord Server](https://discord.gg/VgAWg3c7rU).
 
 <center>
 <iframe src="https://discordapp.com/widget?id=919037515514654721&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>

@@ -16,13 +16,15 @@ lang: ro
 draft: false
 ---
 
+> **Actualizare, decembrie 2026:** SeaVoice for Discord a fost refăcut și nu mai oferă transformarea textului în voce. Acest studiu de caz descrie vechiul bot. Consultați [ghidul SeaVoice for Discord](https://seameet.ai/ro/desktop-app/wiki/discord/seavoice-for-discord/) pentru ce face astăzi.
+
 *După lansarea SeaVoice, unul dintre cei mai rapizi și mai precisi roboți text-to-speech și speech-to-text de pe Discord, am vrut să înțelegem cum interacționau de fapt utilizatorii cu serviciile. În acest blog vom discuta constatările noastre după revizuirea mai multor luni de date reale ale utilizatorilor text-to-speech.*
 
 # SeaVoice: Un bot Discord Text-to-Speech & Speech-to-Text
 
 Discord, fiind o platformă utilizată în principal pentru o combinație de chat audio și text, este un teren de testare fantastic pentru inteligența vocală și serviciile de procesare a limbajului natural.
 Am implementat botul SeaVoice, echipat cu comenzi text-to-speech și speech-to-text, pe Discord în august 2022.
-Pentru a afla mai multe despre cum funcționează botul sau pentru a vedea o scurtă demonstrație video, puteți vizita [Wiki-ul botului Discord SeaVoice](https://wiki.seasalt.ai/seavoice/discord/6-community/).
+Pentru a afla mai multe despre cum funcționează botul sau pentru a vedea o scurtă demonstrație video, puteți vizita [Wiki-ul botului Discord SeaVoice](https://seameet.ai/ro/desktop-app/wiki/discord/seavoice-for-discord/).
 În noiembrie același an, am lansat o nouă versiune cu îmbunătățiri semnificative la nivel de backend (așa cum este descris în postarea noastră anterioară de pe blog: [Botul Discord SeaVoice: Îmbunătățiri backend și de stabilitate](https://seasalt.ai/blog/27-seavoice-discord-backend-improvements/)) care ne permit să înregistrăm date anonime despre modul în care utilizatorii interacționează cu botul SeaVoice.
 În acest blog vom analiza datele utilizatorilor pe o perioadă de 1 lună din comanda text-to-speech.
 
@@ -164,7 +166,7 @@ Cu toate acestea, compania simte o obligație de a lua în considerare continuu 
 
 Vă mulțumim pentru interesul acordat proiectelor noastre Discord Bot și Voice Intelligence! Puteți afla mai multe despre produsul nostru STT pe [pagina noastră de pornire Speech-to-Text](https://suite.seasalt.ai/tts). Pentru o demonstrație individuală a oricărui produs Voice Intelligence, completați [Formularul de rezervare a unei demonstrații](https://calendar.app.google/GcdRQv1DVoiDaoCT6).
 
-Pe partea Discord, puteți afla mai multe despre botul nostru și îl puteți adăuga la serverul dvs. din [Wiki-ul botului Discord SeaVoice](https://wiki.seasalt.ai/seavoice/discord/6-community/). De asemenea, nu ezitați să vă alăturați [Serverului nostru oficial Discord SeaVoice](https://discord.gg/dfAYfwBQ).
+Pe partea Discord, puteți afla mai multe despre botul nostru și îl puteți adăuga la serverul dvs. din [Wiki-ul botului Discord SeaVoice](https://seameet.ai/ro/desktop-app/wiki/discord/seavoice-for-discord/). De asemenea, nu ezitați să vă alăturați [Serverului nostru oficial Discord SeaVoice](https://discord.gg/VgAWg3c7rU).
 
 <center>
 <iframe src="https://discordapp.com/widget?id=919037515514654721&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
