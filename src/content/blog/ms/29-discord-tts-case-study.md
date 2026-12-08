@@ -16,6 +16,7 @@ lang: ms
 draft: false
 ---
 
+> **Kemas kini, Disember 2026:** SeaVoice for Discord telah dibina semula dan tidak lagi menawarkan teks-ke-pertuturan. Kajian kes ini menerangkan bot lama. Lihat [panduan SeaVoice for Discord](https://seameet.ai/ms/desktop-app/wiki/discord/seavoice-for-discord/) untuk fungsinya hari ini.
 
 *Selepas melancarkan SeaVoice, salah satu bot teks-ke-pertuturan dan pertuturan-ke-teks terpantas dan paling tepat di Discord, kami ingin memahami bagaimana pengguna sebenarnya berinteraksi dengan perkhidmatan tersebut. Dalam blog ini kami akan membincangkan penemuan kami selepas menyemak beberapa bulan data pengguna teks-ke-pertuturan sebenar.*
 
@@ -23,7 +24,7 @@ draft: false
 
 Discord, sebagai platform yang terutamanya digunakan untuk gabungan sembang audio dan berasaskan teks, adalah medan ujian yang hebat untuk perkhidmatan kecerdasan suara dan pemprosesan bahasa semula jadi.
 Kami menggunakan Bot SeaVoice, yang dilengkapi dengan arahan teks-ke-pertuturan dan pertuturan-ke-teks, ke Discord pada Ogos 2022.
-Untuk mengetahui lebih lanjut tentang cara bot berfungsi, atau melihat demo video pendek, anda boleh melawat [Wiki Bot Discord SeaVoice](https://wiki.seasalt.ai/seavoice/discord/6-community/).
+Untuk mengetahui lebih lanjut tentang cara bot berfungsi, atau melihat demo video pendek, anda boleh melawat [Wiki Bot Discord SeaVoice](https://seameet.ai/ms/desktop-app/wiki/discord/seavoice-for-discord/).
 Pada November tahun yang sama, kami mengeluarkan versi baharu dengan penambahbaikan backend yang ketara (seperti yang diterangkan dalam catatan blog kami sebelum ini: [Bot Discord SeaVoice: Penambahbaikan Backend & Kestabilan](https://seasalt.ai/blog/27-seavoice-discord-backend-improvements/)) yang membolehkan kami merekod data tanpa nama tentang cara pengguna berinteraksi dengan bot SeaVoice.
 Dalam blog ini kami akan melihat data pengguna selama 1 bulan dari arahan teks-ke-pertuturan.
 
@@ -165,7 +166,7 @@ Walau bagaimanapun, syarikat merasakan kewajipan untuk terus mempertimbangkan is
 
 Terima kasih atas minat anda terhadap projek Bot Discord dan Kecerdasan Suara kami! Anda boleh mengetahui lebih lanjut tentang produk STT kami di [Halaman Utama Pertuturan-ke-Teks](https://suite.seasalt.ai/tts) kami. Untuk demo satu-satu mana-mana produk Kecerdasan Suara kami, isi [Borang Tempahan Demo](https://calendar.app.google/GcdRQv1DVoiDaoCT6).
 
-Di sisi Discord, anda boleh mengetahui lebih lanjut tentang bot kami dan menambahkannya ke pelayan anda dari [Wiki Bot Discord SeaVoice](https://wiki.seasalt.ai/seavoice/discord/6-community/). Juga jangan ragu untuk menyertai [Pelayan Discord SeaVoice Rasmi](https://discord.gg/dfAYfwBQ) kami.
+Di sisi Discord, anda boleh mengetahui lebih lanjut tentang bot kami dan menambahkannya ke pelayan anda dari [Wiki Bot Discord SeaVoice](https://seameet.ai/ms/desktop-app/wiki/discord/seavoice-for-discord/). Juga jangan ragu untuk menyertai [Pelayan Discord SeaVoice Rasmi](https://discord.gg/VgAWg3c7rU) kami.
 
 <center>
 <iframe src="https://discordapp.com/widget?id=919037515514654721&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>

@@ -18,6 +18,7 @@ lang: vi
 draft: false
 ---
 
+> **Cập nhật, tháng 12 năm 2026:** SeaVoice for Discord đã được xây dựng lại và không còn cung cấp chuyển văn bản thành giọng nói. Nghiên cứu điển hình này mô tả bot cũ. Xem [hướng dẫn SeaVoice for Discord](https://seameet.ai/vi/desktop-app/wiki/discord/seavoice-for-discord/) để biết bot làm được gì hiện nay.
 
 *Sau khi ra mắt SeaVoice, một trong những bot chuyển văn bản thành giọng nói và giọng nói thành văn bản nhanh nhất và chính xác nhất trên Discord, chúng tôi muốn hiểu cách người dùng thực sự tương tác với các dịch vụ. Trong blog này, chúng tôi sẽ thảo luận về những phát hiện của mình sau khi xem xét dữ liệu người dùng chuyển văn bản thành giọng nói thực tế trong vài tháng.*
 
@@ -25,7 +26,7 @@ draft: false
 
 Discord, là một nền tảng chủ yếu được sử dụng để kết hợp trò chuyện bằng âm thanh và văn bản, là một sân thử nghiệm tuyệt vời cho các dịch vụ trí tuệ giọng nói và xử lý ngôn ngữ tự nhiên.
 Chúng tôi đã triển khai Bot SeaVoice, được trang bị các lệnh chuyển văn bản thành giọng nói và giọng nói thành văn bản, lên Discord vào tháng 8 năm 2022.
-Để tìm hiểu thêm về cách bot hoạt động hoặc xem video demo ngắn, bạn có thể truy cập [Wiki Bot Discord SeaVoice](https://wiki.seasalt.ai/seavoice/discord/6-community/).
+Để tìm hiểu thêm về cách bot hoạt động hoặc xem video demo ngắn, bạn có thể truy cập [Wiki Bot Discord SeaVoice](https://seameet.ai/vi/desktop-app/wiki/discord/seavoice-for-discord/).
 Vào tháng 11 cùng năm, chúng tôi đã phát hành một phiên bản mới với những cải tiến đáng kể về backend (như được mô tả trong bài đăng blog trước của chúng tôi: [Bot Discord SeaVoice: Cải tiến Backend & Độ ổn định](https://seasalt.ai/blog/27-seavoice-discord-backend-improvements/)) cho phép chúng tôi ghi lại dữ liệu ẩn danh về cách người dùng tương tác với bot SeaVoice.
 Trong blog này, chúng tôi sẽ xem xét dữ liệu người dùng trong 1 tháng từ lệnh chuyển văn bản thành giọng nói.
 
@@ -167,7 +168,7 @@ Tuy nhiên, công ty cảm thấy có nghĩa vụ phải liên tục xem xét c�
 
 Cảm ơn bạn đã quan tâm đến dự án Bot Discord và Trí tuệ giọng nói của chúng tôi! Bạn có thể tìm hiểu thêm về sản phẩm STT của chúng tôi trên [Trang chủ Chuyển giọng nói thành văn bản](https://suite.seasalt.ai/tts) của chúng tôi. Để được demo trực tiếp một trong các sản phẩm Trí tuệ giọng nói của chúng tôi, hãy điền vào [Biểu mẫu Đặt lịch demo](https://calendar.app.google/GcdRQv1DVoiDaoCT6).
 
-Trên Discord, bạn có thể tìm hiểu thêm về bot của chúng tôi và thêm nó vào máy chủ của bạn từ [Wiki Bot Discord SeaVoice](https://wiki.seasalt.ai/seavoice/discord/6-community/). Ngoài ra, hãy thoải mái tham gia [Máy chủ Discord SeaVoice chính thức](https://discord.gg/dfAYfwBQ) của chúng tôi.
+Trên Discord, bạn có thể tìm hiểu thêm về bot của chúng tôi và thêm nó vào máy chủ của bạn từ [Wiki Bot Discord SeaVoice](https://seameet.ai/vi/desktop-app/wiki/discord/seavoice-for-discord/). Ngoài ra, hãy thoải mái tham gia [Máy chủ Discord SeaVoice chính thức](https://discord.gg/VgAWg3c7rU) của chúng tôi.
 
 <center>
 <iframe src="https://discordapp.com/widget?id=919037515514654721&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>

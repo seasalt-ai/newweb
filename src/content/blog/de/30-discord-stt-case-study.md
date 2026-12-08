@@ -15,11 +15,13 @@ lang: de
 draft: false
 ---
 
+> **Update, Dezember 2026:** SeaVoice for Discord wurde neu entwickelt. Statt Live-Untertiteln und Aufnahmen postet er jetzt am Ende des Anrufs ein Transkript und eine Zusammenfassung im Kanal. Diese Fallstudie beschreibt den alten Bot. Siehe die [Anleitung zu SeaVoice for Discord](https://seameet.ai/de/desktop-app/wiki/discord/seavoice-for-discord/).
+
 *Nach dem Start von SeaVoice, einem der schnellsten und genauesten Text-zu-Sprache- und Sprache-zu-Text-Bots auf Discord, wollten wir verstehen, wie Benutzer tatsächlich mit den Diensten interagierten. In diesem Blog werden wir unsere Erkenntnisse nach der Überprüfung mehrerer Wochen realer Sprache-zu-Text-Benutzerdaten diskutieren.*
 
 # SeaVoice: Ein Text-zu-Sprache- & Sprache-zu-Text-Discord-Bot
 
-Discord, als Plattform, die hauptsächlich für eine Kombination aus Audio- und Text-basiertem Chat verwendet wird, ist ein fantastisches Testgelände für Sprachintelligenz- und natürliche Sprachverarbeitungsdienste. Wir haben den SeaVoice Bot, ausgestattet mit Text-zu-Sprache- und Sprache-zu-Text-Befehlen, im August 2022 auf Discord bereitgestellt. Um mehr darüber zu erfahren, wie der Bot funktioniert, oder ein kurzes Video-Demo zu sehen, können Sie das [SeaVoice Bot Wiki](https://wiki.seasalt.ai/seavoice/discord/1-intro-discord-bot/) besuchen. Im November desselben Jahres veröffentlichten wir eine neue Version mit signifikanten Backend-Verbesserungen (wie in unserem Blogbeitrag beschrieben: [SeaVoice Discord Bot: Backend- & Stabilitätsverbesserungen](https://seasalt.ai/blog/27-seavoice-discord-backend-improvements/)), die es uns ermöglichen, anonyme Daten darüber aufzuzeichnen, wie Benutzer mit dem SeaVoice Bot interagieren. In unserem letzten Blog ([TTS Discord Bot Fallstudie](https://seasalt.ai/blog/29-discord-tts-case-study/)) analysierten wir 1 Monat Benutzerdaten aus dem Text-zu-Sprache-Befehl. Als Fortsetzung werden wir in diesem Beitrag etwa 3 Wochen Sprache-zu-Text-Benutzerdaten betrachten.
+Discord, als Plattform, die hauptsächlich für eine Kombination aus Audio- und Text-basiertem Chat verwendet wird, ist ein fantastisches Testgelände für Sprachintelligenz- und natürliche Sprachverarbeitungsdienste. Wir haben den SeaVoice Bot, ausgestattet mit Text-zu-Sprache- und Sprache-zu-Text-Befehlen, im August 2022 auf Discord bereitgestellt. Um mehr darüber zu erfahren, wie der Bot funktioniert, oder ein kurzes Video-Demo zu sehen, können Sie das [SeaVoice Bot Wiki](https://seameet.ai/de/desktop-app/wiki/discord/seavoice-for-discord/) besuchen. Im November desselben Jahres veröffentlichten wir eine neue Version mit signifikanten Backend-Verbesserungen (wie in unserem Blogbeitrag beschrieben: [SeaVoice Discord Bot: Backend- & Stabilitätsverbesserungen](https://seasalt.ai/blog/27-seavoice-discord-backend-improvements/)), die es uns ermöglichen, anonyme Daten darüber aufzuzeichnen, wie Benutzer mit dem SeaVoice Bot interagieren. In unserem letzten Blog ([TTS Discord Bot Fallstudie](https://seasalt.ai/blog/29-discord-tts-case-study/)) analysierten wir 1 Monat Benutzerdaten aus dem Text-zu-Sprache-Befehl. Als Fortsetzung werden wir in diesem Beitrag etwa 3 Wochen Sprache-zu-Text-Benutzerdaten betrachten.
 
 ## SeaVoice STT-Nutzung
 
@@ -173,7 +175,7 @@ Wir hoffen, dass diese geplanten Funktionen es uns ermöglichen werden, Sprachka
 
 Vielen Dank für Ihr Interesse an unserem Discord Bot und vielen Dank an unsere Benutzer für Ihre anhaltende Unterstützung! Weitere Informationen zu unserem STT-Produkt finden Sie auf unserer [SeaVoice Speech-to-Text Homepage](https://suite.seasalt.ai/tts). Für eine persönliche Demo unserer Voice Intelligence-Produkte füllen Sie das [Demo-Buchungsformular](https://calendar.app.google/GcdRQv1DVoiDaoCT6) aus.
 
-Wenn Sie den SeaVoice Bot noch nicht ausprobiert haben, können Sie mehr über unseren Bot erfahren und ihn Ihrem Server über das [SeaVoice Discord Bot Wiki](https://wiki.seasalt.ai/seavoice/discord/1-intro-discord-bot/) hinzufügen. Fühlen Sie sich auch frei, unserem [Offiziellen SeaVoice Discord Server](https://discord.gg/dfAYfwBQ) beizutreten.
+Wenn Sie den SeaVoice Bot noch nicht ausprobiert haben, können Sie mehr über unseren Bot erfahren und ihn Ihrem Server über das [SeaVoice Discord Bot Wiki](https://seameet.ai/de/desktop-app/wiki/discord/seavoice-for-discord/) hinzufügen. Fühlen Sie sich auch frei, unserem [Offiziellen SeaVoice Discord Server](https://discord.gg/VgAWg3c7rU) beizutreten.
 
 <center>
 <iframe src="https://discordapp.com/widget?id=919037515514654721&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>

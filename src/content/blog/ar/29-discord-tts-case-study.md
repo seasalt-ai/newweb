@@ -15,6 +15,7 @@ lang: ar
 draft: false
 ---
 
+> **تحديث، ديسمبر 2026:** أُعيد بناء SeaVoice for Discord بالكامل ولم يعد يوفر تحويل النص إلى كلام. تصف دراسة الحالة هذه البوت القديم. راجع [دليل SeaVoice for Discord](https://seameet.ai/ar/desktop-app/wiki/discord/seavoice-for-discord/) لمعرفة ما يفعله اليوم.
 
 *بعد إطلاق SeaVoice، أحد أسرع وأدق روبوتات تحويل النص إلى كلام والكلام إلى نص على Discord، أردنا أن نفهم كيف يتفاعل المستخدمون بالفعل مع الخدمات. في هذه المدونة، سنناقش النتائج التي توصلنا إليها بعد مراجعة عدة أشهر من بيانات مستخدمي تحويل النص إلى كلام الحقيقية.*
 
@@ -22,7 +23,7 @@ draft: false
 
 Discord، كمنصة تستخدم بشكل أساسي لمزيج من الدردشة الصوتية والنصية، هي أرض اختبار رائعة لخدمات الذكاء الصوتي ومعالجة اللغة الطبيعية.
 لقد قمنا بنشر بوت SeaVoice، المجهز بأوامر تحويل النص إلى كلام والكلام إلى نص، على Discord في أغسطس 2022.
-لمعرفة المزيد حول كيفية عمل البوت، أو لمشاهدة عرض فيديو قصير، يمكنك زيارة [ويكي بوت Discord SeaVoice](https://wiki.seasalt.ai/seavoice/discord/6-community/).
+لمعرفة المزيد حول كيفية عمل البوت، أو لمشاهدة عرض فيديو قصير، يمكنك زيارة [ويكي بوت Discord SeaVoice](https://seameet.ai/ar/desktop-app/wiki/discord/seavoice-for-discord/).
 في نوفمبر من نفس العام، أصدرنا نسخة جديدة مع تحسينات كبيرة في الواجهة الخلفية (كما هو موضح في منشور مدونتنا السابق: [بوت Discord SeaVoice: تحسينات الواجهة الخلفية والاستقرار](https://seasalt.ai/blog/27-seavoice-discord-backend-improvements/)) التي تسمح لنا بتسجيل بيانات مجهولة المصدر حول كيفية تفاعل المستخدمين مع بوت SeaVoice.
 في هذه المدونة، سنلقي نظرة على بيانات المستخدم لمدة شهر واحد من أمر تحويل النص إلى كلام.
 
@@ -164,7 +165,7 @@ __*لماذا لا تتحدث؟*__
 
 شكرًا لاهتمامك بمشروعي بوت Discord والذكاء الصوتي! يمكنك معرفة المزيد عن منتج STT الخاص بنا على [صفحتنا الرئيسية لتحويل الكلام إلى نص](https://suite.seasalt.ai/tts). للحصول على عرض توضيحي فردي لأي من منتجات الذكاء الصوتي لدينا، املأ [نموذج حجز عرض توضيحي](https://calendar.app.google/GcdRQv1DVoiDaoCT6).
 
-على جانب Discord، يمكنك معرفة المزيد عن البوت الخاص بنا وإضافته إلى خادمك من [ويكي بوت Discord SeaVoice](https://wiki.seasalt.ai/seavoice/discord/6-community/). لا تتردد أيضًا في الانضمام إلى [خادم Discord SeaVoice الرسمي](https://discord.gg/dfAYfwBQ) الخاص بنا.
+على جانب Discord، يمكنك معرفة المزيد عن البوت الخاص بنا وإضافته إلى خادمك من [ويكي بوت Discord SeaVoice](https://seameet.ai/ar/desktop-app/wiki/discord/seavoice-for-discord/). لا تتردد أيضًا في الانضمام إلى [خادم Discord SeaVoice الرسمي](https://discord.gg/VgAWg3c7rU) الخاص بنا.
 
 <center>
 <iframe src="https://discordapp.com/widget?id=919037515514654721&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>

@@ -13,11 +13,13 @@ lang: ja
 draft: false
 ---
 
+> **2026年12月更新:** SeaVoice for Discord は全面的に作り直されました。リアルタイム字幕と録音の代わりに、通話終了時に文字起こしと要約をチャンネルに投稿します。このケーススタディは旧ボットについてのものです。[SeaVoice for Discord ガイド](https://seameet.ai/ja/desktop-app/wiki/discord/seavoice-for-discord/)をご覧ください。
+
 *Discordで最速かつ最も正確なテキスト読み上げおよび音声テキスト変換ボットの1つであるSeaVoiceを立ち上げた後、ユーザーが実際にサービスとどのようにやり取りしているかを理解したいと考えました。このブログでは、数週間にわたる実際の音声テキスト変換ユーザーデータをレビューした後の調査結果を議論します。*
 
 # SeaVoice：テキスト読み上げおよび音声テキスト変換Discordボット
 
-Discordは、主に音声とテキストベースのチャットの組み合わせに使用されるプラットフォームであり、音声インテリジェンスと自然言語処理サービスにとって素晴らしいテストグラウンドです。私たちは、テキスト読み上げおよび音声テキスト変換コマンドを備えたSeaVoiceボットを2022年8月にDiscordに展開しました。ボットの動作方法の詳細、または短いビデオデモを見るには、[SeaVoiceボットWiki](https://wiki.seasalt.ai/seavoice/discord/1-intro-discord-bot/)をご覧ください。同年11月には、大幅なバックエンドの改善（ブログ投稿：[SeaVoice Discordボット：バックエンドと安定性の改善](https://seasalt.ai/blog/27-seavoice-discord-backend-improvements/)で説明）を伴う新バージョンをリリースしました。これにより、ユーザーがSeaVoiceボットとどのようにやり取りしているかに関する匿名データを記録できます。前回のブログ（[TTS Discordボットのケーススタディ](https://seasalt.ai/blog/29-discord-tts-case-study/)）では、テキスト読み上げコマンドからの1か月分のユーザーデータを分析しました。今回は、約3週間分の音声テキスト変換ユーザーデータを見ていきます。
+Discordは、主に音声とテキストベースのチャットの組み合わせに使用されるプラットフォームであり、音声インテリジェンスと自然言語処理サービスにとって素晴らしいテストグラウンドです。私たちは、テキスト読み上げおよび音声テキスト変換コマンドを備えたSeaVoiceボットを2022年8月にDiscordに展開しました。ボットの動作方法の詳細、または短いビデオデモを見るには、[SeaVoiceボットWiki](https://seameet.ai/ja/desktop-app/wiki/discord/seavoice-for-discord/)をご覧ください。同年11月には、大幅なバックエンドの改善（ブログ投稿：[SeaVoice Discordボット：バックエンドと安定性の改善](https://seasalt.ai/blog/27-seavoice-discord-backend-improvements/)で説明）を伴う新バージョンをリリースしました。これにより、ユーザーがSeaVoiceボットとどのようにやり取りしているかに関する匿名データを記録できます。前回のブログ（[TTS Discordボットのケーススタディ](https://seasalt.ai/blog/29-discord-tts-case-study/)）では、テキスト読み上げコマンドからの1か月分のユーザーデータを分析しました。今回は、約3週間分の音声テキスト変換ユーザーデータを見ていきます。
 
 ## SeaVoice STTの使用状況
 
@@ -171,7 +173,7 @@ AIの開発は倫理的ジレンマの奔流に囲まれています。私たち
 
 Discordボットにご興味をお持ちいただきありがとうございます。そして、継続的なご支援をいただいているユーザーの皆様に感謝いたします！STT製品の詳細については、[SeaVoice音声テキスト変換ホームページ](https://suite.seasalt.ai/tts)をご覧ください。当社の音声インテリジェンス製品のいずれかの1対1デモについては、[デモ予約フォーム](https://calendar.app.google/GcdRQv1DVoiDaoCT6)にご記入ください。
 
-まだSeaVoiceボットを試していない場合は、[SeaVoice DiscordボットWiki](https://wiki.seasalt.ai/seavoice/discord/1-intro-discord-bot/)からボットの詳細を確認し、サーバーに追加できます。また、お気軽に[公式SeaVoice Discordサーバー](https://discord.gg/dfAYfwBQ)にご参加ください。
+まだSeaVoiceボットを試していない場合は、[SeaVoice DiscordボットWiki](https://seameet.ai/ja/desktop-app/wiki/discord/seavoice-for-discord/)からボットの詳細を確認し、サーバーに追加できます。また、お気軽に[公式SeaVoice Discordサーバー](https://discord.gg/VgAWg3c7rU)にご参加ください。
 
 <center>
 <iframe src="https://discordapp.com/widget?id=919037515514654721&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>

@@ -16,6 +16,7 @@ lang: th
 draft: false
 ---
 
+> **อัปเดต ธันวาคม 2026:** SeaVoice for Discord ได้รับการสร้างใหม่ทั้งหมด บทความนี้อธิบายบอตรุ่นเก่าและวิธีที่บอตจัดเก็บข้อมูล บอตใหม่ใช้คำสั่ง `/seavoice` และเสียงกับบทถอดความจะผ่านบอตไปโดยไม่ถูกเก็บไว้ ดู[คู่มือ SeaVoice for Discord](https://seameet.ai/th/desktop-app/wiki/discord/seavoice-for-discord/)และ[นโยบายความเป็นส่วนตัวของ SeaMeet](https://seameet.ai/en/privacy/)
 
 *SeaVoice Discord Bot ได้รับความนิยมในฐานะหนึ่งในตัวเลือกที่ดีที่สุดสำหรับการถอดเสียงพูดในช่องเสียง Discord ด้วยการเปิดตัวล่าสุด เรากำลังเปิดตัวการปรับปรุงแบ็กเอนด์ครั้งใหญ่ ซึ่งช่วยเพิ่มความเสถียรของบอทและช่วยในการพัฒนาในอนาคต*
 
@@ -51,7 +52,7 @@ draft: false
 คุณสมบัติหนึ่งที่กำลังจะมาถึงคือการกำหนดค่าเซิร์ฟเวอร์และ/หรือผู้ใช้ที่ปรับแต่งได้
 ด้วยฐานข้อมูลที่พร้อมใช้งาน สิ่งนี้จะช่วยให้เราสามารถบันทึกการตั้งค่าในอนาคตได้ เช่น คุณต้องการให้เตือนว่ามีการบันทึกการสนทนาด้วยเสียงหรือไม่ ใครได้รับลิงก์ดาวน์โหลดการถอดเสียงการโทร หรือใครต้องการเลือกที่จะไม่ถูกบันทึก
 
-มีแนวคิดใดบ้างที่คุณต้องการให้เพิ่มเข้ามาตอนนี้ที่เราสามารถบันทึกข้อมูลได้? อย่าลังเลที่จะส่งข้อเสนอแนะมาให้เราที่ [เซิร์ฟเวอร์ Discord อย่างเป็นทางการของ SeaVoice](https://discord.gg/dfAYfwBQ)!
+มีแนวคิดใดบ้างที่คุณต้องการให้เพิ่มเข้ามาตอนนี้ที่เราสามารถบันทึกข้อมูลได้? อย่าลังเลที่จะส่งข้อเสนอแนะมาให้เราที่ [เซิร์ฟเวอร์ Discord อย่างเป็นทางการของ SeaVoice](https://discord.gg/VgAWg3c7rU)!
 
 <center>
 <iframe src="https://discordapp.com/widget?id=919037515514654721&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
@@ -59,8 +60,8 @@ draft: false
 
 ## ลองใช้เลย!
 
-และหากคุณยังไม่ได้ลองใช้ SeaVoice Bot เวอร์ชันล่าสุด ลองเลย! เชิญ [SeaVoice Discord Bot](https://discord.com/oauth2/authorize?client_id=1001955060210749492&scope=bot) ไปยังเซิร์ฟเวอร์ของคุณ
-อย่าลังเลที่จะอ่าน [เอกสารประกอบของ SeaVoice Bot](https://wiki.seasalt.ai/seavoice/discord/discord-bot/) เพื่อดูว่าคุณจะใช้บอทให้เหมาะสมกับความต้องการของชุมชนของคุณได้อย่างไร
+และหากคุณยังไม่ได้ลองใช้ SeaVoice Bot เวอร์ชันล่าสุด ลองเลย! เชิญ [SeaVoice Discord Bot](https://discord.com/oauth2/authorize?client_id=1001955060210749492&permissions=1084416&scope=bot%20applications.commands) ไปยังเซิร์ฟเวอร์ของคุณ
+อย่าลังเลที่จะอ่าน [เอกสารประกอบของ SeaVoice Bot](https://seameet.ai/th/desktop-app/wiki/discord/seavoice-for-discord/) เพื่อดูว่าคุณจะใช้บอทให้เหมาะสมกับความต้องการของชุมชนของคุณได้อย่างไร
 
 โปรดติดตามการอัปเดตที่น่าตื่นเต้นที่จะมาถึง!
 

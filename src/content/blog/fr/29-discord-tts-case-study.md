@@ -16,6 +16,7 @@ lang: fr
 draft: false
 ---
 
+> **Mise à jour, décembre 2026:** SeaVoice for Discord a été reconstruit et ne propose plus la synthèse vocale. Cette étude de cas décrit l'ancien bot. Consultez le [guide SeaVoice for Discord](https://seameet.ai/fr/desktop-app/wiki/discord/seavoice-for-discord/) pour voir ce qu'il fait aujourd'hui.
 
 *Après le lancement de SeaVoice, l'un des bots de synthèse vocale et de reconnaissance vocale les plus rapides et les plus précis sur Discord, nous voulions comprendre comment les utilisateurs interagissaient réellement avec les services. Dans ce blog, nous discuterons de nos découvertes après avoir examiné plusieurs mois de données réelles d'utilisateurs de synthèse vocale.*
 
@@ -23,7 +24,7 @@ draft: false
 
 Discord, étant une plateforme principalement utilisée pour une combinaison de chat audio et textuel, est un fantastique terrain d'essai pour les services d'intelligence vocale et de traitement du langage naturel.
 Nous avons déployé le bot SeaVoice, équipé de commandes de synthèse vocale et de reconnaissance vocale, sur Discord en août 2022.
-Pour en savoir plus sur le fonctionnement du bot, ou voir une courte démonstration vidéo, vous pouvez visiter le [Wiki du bot Discord SeaVoice](https://wiki.seasalt.ai/seavoice/discord/6-community/).
+Pour en savoir plus sur le fonctionnement du bot, ou voir une courte démonstration vidéo, vous pouvez visiter le [Wiki du bot Discord SeaVoice](https://seameet.ai/fr/desktop-app/wiki/discord/seavoice-for-discord/).
 En novembre de la même année, nous avons publié une nouvelle version avec des améliorations significatives du backend (comme décrit dans notre précédent article de blog : [Bot Discord SeaVoice : Améliorations du backend et de la stabilité](https://seasalt.ai/blog/27-seavoice-discord-backend-improvements/)) qui nous permettent d'enregistrer des données anonymes sur la façon dont les utilisateurs interagissent avec le bot SeaVoice.
 Dans ce blog, nous examinerons 1 mois de données utilisateur de la commande de synthèse vocale.
 
@@ -165,7 +166,7 @@ Cependant, l'entreprise se sent obligée de considérer continuellement ces prob
 
 Merci de votre intérêt pour notre bot Discord et nos projets d'intelligence vocale ! Vous pouvez en savoir plus sur notre produit STT sur notre [page d'accueil de la reconnaissance vocale](https://suite.seasalt.ai/tts). Pour une démonstration individuelle de l'un de nos produits d'intelligence vocale, remplissez le [formulaire de réservation de démonstration](https://calendar.app.google/GcdRQv1DVoiDaoCT6).
 
-Du côté de Discord, vous pouvez en savoir plus sur notre bot et l'ajouter à votre serveur à partir du [Wiki du bot Discord SeaVoice](https://wiki.seasalt.ai/seavoice/discord/6-community/). N'hésitez pas également à rejoindre notre [serveur Discord officiel SeaVoice](https://discord.gg/dfAYfwBQ).
+Du côté de Discord, vous pouvez en savoir plus sur notre bot et l'ajouter à votre serveur à partir du [Wiki du bot Discord SeaVoice](https://seameet.ai/fr/desktop-app/wiki/discord/seavoice-for-discord/). N'hésitez pas également à rejoindre notre [serveur Discord officiel SeaVoice](https://discord.gg/VgAWg3c7rU).
 
 <center>
 <iframe src="https://discordapp.com/widget?id=919037515514654721&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>

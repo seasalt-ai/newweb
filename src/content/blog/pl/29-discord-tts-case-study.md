@@ -16,6 +16,7 @@ lang: pl
 draft: false
 ---
 
+> **Aktualizacja, grudzień 2026:** SeaVoice for Discord został zbudowany od nowa i nie oferuje już zamiany tekstu na mowę. To studium przypadku opisuje starego bota. Co robi dziś, opisuje [przewodnik po SeaVoice for Discord](https://seameet.ai/pl/desktop-app/wiki/discord/seavoice-for-discord/).
 
 *Po uruchomieniu SeaVoice, jednego z najszybszych i najdokładniejszych botów zamiany tekstu na mowę i mowy na tekst na Discordzie, chcieliśmy zrozumieć, w jaki sposób użytkownicy faktycznie wchodzą w interakcję z usługami. W tym blogu omówimy nasze odkrycia po przejrzeniu kilkumiesięcznych danych użytkowników zamiany tekstu na mowę.*
 
@@ -23,7 +24,7 @@ draft: false
 
 Discord, będąc platformą używaną głównie do kombinacji czatów audio i tekstowych, jest fantastycznym poligonem doświadczalnym dla usług inteligencji głosowej i przetwarzania języka naturalnego.
 W sierpniu 2022 roku wdrożyliśmy na Discorda bota SeaVoice, wyposażonego w polecenia zamiany tekstu na mowę i mowy na tekst.
-Aby dowiedzieć się więcej o działaniu bota lub obejrzeć krótkie wideo demonstracyjne, odwiedź [wiki bota SeaVoice na Discordzie](https://wiki.seasalt.ai/seavoice/discord/6-community/).
+Aby dowiedzieć się więcej o działaniu bota lub obejrzeć krótkie wideo demonstracyjne, odwiedź [wiki bota SeaVoice na Discordzie](https://seameet.ai/pl/desktop-app/wiki/discord/seavoice-for-discord/).
 W listopadzie tego samego roku wydaliśmy nową wersję ze znacznymi ulepszeniami zaplecza (opisanymi w naszym poprzednim wpisie na blogu: [Bot SeaVoice na Discordzie: ulepszenia zaplecza i stabilności](https://seasalt.ai/blog/27-seavoice-discord-backend-improvements/)), które pozwalają nam rejestrować anonimowe dane o tym, w jaki sposób użytkownicy wchodzą w interakcję z botem SeaVoice.
 W tym blogu przyjrzymy się danym użytkowników z 1 miesiąca z polecenia zamiany tekstu na mowę.
 
@@ -165,7 +166,7 @@ Jednak firma czuje się zobowiązana do ciągłego rozważania tych kwestii w mi
 
 Dziękujemy za zainteresowanie naszym botem na Discordzie i projektami Voice Intelligence! Więcej o naszym produkcie STT dowiesz się na naszej [stronie głównej zamiany mowy na tekst](https://suite.seasalt.ai/tts). Aby uzyskać indywidualną demonstrację dowolnego z naszych produktów Voice Intelligence, wypełnij [formularz rezerwacji demonstracji](https://calendar.app.google/GcdRQv1DVoiDaoCT6).
 
-Po stronie Discorda możesz dowiedzieć się więcej o naszym bocie i dodać go do swojego serwera z [wiki bota SeaVoice na Discordzie](https://wiki.seasalt.ai/seavoice/discord/6-community/). Zapraszamy również do dołączenia do naszego [oficjalnego serwera SeaVoice na Discordzie](https://discord.gg/dfAYfwBQ).
+Po stronie Discorda możesz dowiedzieć się więcej o naszym bocie i dodać go do swojego serwera z [wiki bota SeaVoice na Discordzie](https://seameet.ai/pl/desktop-app/wiki/discord/seavoice-for-discord/). Zapraszamy również do dołączenia do naszego [oficjalnego serwera SeaVoice na Discordzie](https://discord.gg/VgAWg3c7rU).
 
 <center>
 <iframe src="https://discordapp.com/widget?id=919037515514654721&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>

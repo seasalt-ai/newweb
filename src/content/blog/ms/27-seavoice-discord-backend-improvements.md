@@ -17,6 +17,7 @@ lang: ms
 draft: false
 ---
 
+> **Kemas kini, Disember 2026:** SeaVoice for Discord telah dibina semula. Catatan ini menerangkan bot lama dan cara ia menyimpan data. Bot baharu menggunakan arahan `/seavoice`, dan audio serta transkrip hanya melaluinya tanpa disimpan. Lihat [panduan SeaVoice for Discord](https://seameet.ai/ms/desktop-app/wiki/discord/seavoice-for-discord/) dan [Dasar Privasi SeaMeet](https://seameet.ai/en/privacy/).
 
 *SeaVoice Discord Bot telah mendapat populariti sebagai salah satu pilihan terbaik untuk menyalin pertuturan dalam saluran suara Discord. Dengan keluaran terbaru, kami melancarkan penambahbaikan backend besar-besaran yang meningkatkan kestabilan bot dan membantu pembangunan masa depan.*
 
@@ -52,7 +53,7 @@ Banyak bahagian kemas kini ini tidak akan ketara, tetapi bagi kami bahagian yang
 Satu ciri yang akan datang ialah konfigurasi pelayan dan/atau pengguna yang boleh disesuaikan.
 Dengan pangkalan data yang ada, ini akan membolehkan kami menyimpan pilihan pada masa hadapan, seperti sama ada anda ingin diingatkan bahawa sembang suara sedang dirakam, siapa yang menerima pautan muat turun ke transkripsi panggilan, atau siapa yang ingin menarik diri daripada dirakam.
 
-Ada idea yang anda ingin lihat ditambah sekarang setelah kami boleh menyimpan data? Jangan ragu untuk menghantar beberapa cadangan kepada kami melalui [Pelayan Discord Rasmi SeaVoice](https://discord.gg/dfAYfwBQ)!
+Ada idea yang anda ingin lihat ditambah sekarang setelah kami boleh menyimpan data? Jangan ragu untuk menghantar beberapa cadangan kepada kami melalui [Pelayan Discord Rasmi SeaVoice](https://discord.gg/VgAWg3c7rU)!
 
 <center>
 <iframe src="https://discordapp.com/widget?id=919037515514654721&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
@@ -60,8 +61,8 @@ Ada idea yang anda ingin lihat ditambah sekarang setelah kami boleh menyimpan da
 
 ## Cubalah!
 
-Dan jika anda belum mencuba keluaran terbaru SeaVoice Bot, cubalah! Jemput [SeaVoice Discord Bot](https://discord.com/oauth2/authorize?client_id=1001955060210749492&scope=bot) ke pelayan anda.
-Jangan ragu untuk membaca [dokumentasi SeaVoice Bot](https://wiki.seasalt.ai/seavoice/discord/discord-bot/) juga untuk melihat bagaimana anda boleh menggunakan bot untuk memenuhi keperluan komuniti anda dengan sebaik-baiknya.
+Dan jika anda belum mencuba keluaran terbaru SeaVoice Bot, cubalah! Jemput [SeaVoice Discord Bot](https://discord.com/oauth2/authorize?client_id=1001955060210749492&permissions=1084416&scope=bot%20applications.commands) ke pelayan anda.
+Jangan ragu untuk membaca [dokumentasi SeaVoice Bot](https://seameet.ai/ms/desktop-app/wiki/discord/seavoice-for-discord/) juga untuk melihat bagaimana anda boleh menggunakan bot untuk memenuhi keperluan komuniti anda dengan sebaik-baiknya.
 
 Nantikan kemas kini menarik yang akan datang!
 

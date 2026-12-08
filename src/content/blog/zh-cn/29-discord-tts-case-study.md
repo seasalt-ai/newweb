@@ -14,6 +14,7 @@ lang: zh-cn
 draft: false
 ---
 
+> **2026 年 12 月更新:** SeaVoice for Discord 已全面重建，不再提供文字转语音。本案例研究介绍的是旧版机器人。当前功能请参阅[SeaVoice for Discord 使用指南](https://seameet.ai/zh-CN/desktop-app/wiki/discord/seavoice-for-discord/)。
 
 *在 Discord 上推出 SeaVoice（最快、最准确的文本转语音和语音转文本机器人之一）后，我们想了解用户实际如何与服务互动。在这篇博客中，我们将讨论在审查了几个月的真实文本转语音用户数据后，我们的发现。*
 
@@ -21,7 +22,7 @@ draft: false
 
 Discord 是一个主要用于音频和文本聊天组合的平台，是语音智能和自然语言处理服务的绝佳测试场。
 我们于 2022 年 8 月在 Discord 上部署了 SeaVoice 机器人，配备了文本转语音和语音转文本命令。
-要了解有关机器人工作原理的更多信息，或观看简短的视频演示，您可以访问 [SeaVoice Discord 机器人维基](https://wiki.seasalt.ai/seavoice/discord/6-community/)。
+要了解有关机器人工作原理的更多信息，或观看简短的视频演示，您可以访问 [SeaVoice Discord 机器人维基](https://seameet.ai/zh-CN/desktop-app/wiki/discord/seavoice-for-discord/)。
 同年 11 月，我们发布了一个新版本，其中包含显著的后端改进（如我们之前的博客文章所述：[SeaVoice Discord 机器人：后端和稳定性改进](https://seasalt.ai/blog/27-seavoice-discord-backend-improvements/)），这使我们能够记录用户如何与 SeaVoice 机器人互动的匿名数据。
 在这篇博客中，我们将查看文本转语音命令的 1 个月用户数据。
 
@@ -163,7 +164,7 @@ __*你为什么不说话？*__
 
 感谢您对我们的 Discord 机器人和语音智能项目的兴趣！您可以在我们的 [语音转文本主页](https://suite.seasalt.ai/tts) 上了解有关我们 STT 产品的更多信息。要获得我们任何语音智能产品的一对一演示，请填写 [预订演示表单](https://calendar.app.google/GcdRQv1DVoiDaoCT6)。
 
-在 Discord 方面，您可以从 [SeaVoice Discord 机器人维基](https://wiki.seasalt.ai/seavoice/discord/6-community/) 了解有关我们机器人的更多信息并将其添加到您的服务器。也欢迎加入我们的 [官方 SeaVoice Discord 服务器](https://discord.gg/dfAYfwBQ)。
+在 Discord 方面，您可以从 [SeaVoice Discord 机器人维基](https://seameet.ai/zh-CN/desktop-app/wiki/discord/seavoice-for-discord/) 了解有关我们机器人的更多信息并将其添加到您的服务器。也欢迎加入我们的 [官方 SeaVoice Discord 服务器](https://discord.gg/VgAWg3c7rU)。
 
 <center>
 <iframe src="https://discordapp.com/widget?id=919037515514654721&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>

@@ -15,11 +15,13 @@ lang: ms
 draft: false
 ---
 
+> **Kemas kini, Disember 2026:** SeaVoice for Discord telah dibina semula. Sebagai ganti sari kata langsung dan rakaman, ia kini menyiarkan transkrip dan ringkasan dalam saluran apabila panggilan tamat. Kajian kes ini menerangkan bot lama. Lihat [panduan SeaVoice for Discord](https://seameet.ai/ms/desktop-app/wiki/discord/seavoice-for-discord/).
+
 *Selepas melancarkan SeaVoice, salah satu bot teks-ke-ucapan dan ucapan-ke-teks terpantas dan paling tepat di Discord, kami ingin memahami bagaimana pengguna sebenarnya berinteraksi dengan perkhidmatan tersebut. Dalam blog ini kami akan membincangkan penemuan kami selepas mengkaji beberapa minggu data pengguna suara ke teks sebenar.*
 
 # SeaVoice: Bot Discord Teks-ke-Ucapan & Ucapan-ke-Teks
 
-Discord, sebagai platform yang digunakan terutamanya untuk gabungan sembang berasaskan audio dan teks, adalah medan ujian yang hebat untuk perkhidmatan kecerdasan suara dan pemprosesan bahasa semula jadi. Kami menggunakan Bot SeaVoice, yang dilengkapi dengan arahan teks-ke-ucapan dan ucapan-ke-teks, ke Discord pada Ogos 2022. Untuk mengetahui lebih lanjut tentang cara bot berfungsi, atau melihat demo video pendek, anda boleh melawat [wiki Bot SeaVoice](https://wiki.seasalt.ai/seavoice/discord/1-intro-discord-bot/). Pada November tahun yang sama, kami mengeluarkan versi baharu dengan penambahbaikan backend yang ketara (seperti yang diterangkan dalam catatan blog kami: [Bot Discord SeaVoice: Penambahbaikan Backend & Kestabilan](https://seasalt.ai/blog/27-seavoice-discord-backend-improvements/)) yang membolehkan kami merekod data tanpa nama tentang cara pengguna berinteraksi dengan bot SeaVoice. Dalam blog terakhir kami ([Kajian Kes Bot Discord TTS](https://seasalt.ai/blog/29-discord-tts-case-study/)) kami menganalisis data pengguna selama 1 bulan daripada arahan teks-ke-ucapan. Sebagai susulan, dalam catatan ini kami akan melihat data pengguna suara ke teks selama kira-kira 3 minggu.
+Discord, sebagai platform yang digunakan terutamanya untuk gabungan sembang berasaskan audio dan teks, adalah medan ujian yang hebat untuk perkhidmatan kecerdasan suara dan pemprosesan bahasa semula jadi. Kami menggunakan Bot SeaVoice, yang dilengkapi dengan arahan teks-ke-ucapan dan ucapan-ke-teks, ke Discord pada Ogos 2022. Untuk mengetahui lebih lanjut tentang cara bot berfungsi, atau melihat demo video pendek, anda boleh melawat [wiki Bot SeaVoice](https://seameet.ai/ms/desktop-app/wiki/discord/seavoice-for-discord/). Pada November tahun yang sama, kami mengeluarkan versi baharu dengan penambahbaikan backend yang ketara (seperti yang diterangkan dalam catatan blog kami: [Bot Discord SeaVoice: Penambahbaikan Backend & Kestabilan](https://seasalt.ai/blog/27-seavoice-discord-backend-improvements/)) yang membolehkan kami merekod data tanpa nama tentang cara pengguna berinteraksi dengan bot SeaVoice. Dalam blog terakhir kami ([Kajian Kes Bot Discord TTS](https://seasalt.ai/blog/29-discord-tts-case-study/)) kami menganalisis data pengguna selama 1 bulan daripada arahan teks-ke-ucapan. Sebagai susulan, dalam catatan ini kami akan melihat data pengguna suara ke teks selama kira-kira 3 minggu.
 
 ## Penggunaan STT SeaVoice
 
@@ -173,7 +175,7 @@ Kami berharap ciri-ciri yang dirancang ini akan membolehkan kami terus menjadika
 
 Terima kasih atas minat anda terhadap Bot Discord kami dan terima kasih kepada pengguna kami atas sokongan berterusan anda! Anda boleh mengetahui lebih lanjut tentang produk STT kami di [Halaman Utama SeaVoice Speech-to-Text](https://suite.seasalt.ai/tts) kami. Untuk demo satu-satu mana-mana produk Voice Intelligence kami, isi [Borang Tempahan Demo](https://calendar.app.google/GcdRQv1DVoiDaoCT6).
 
-Jika anda belum mencuba bot SeaVoice, anda boleh mengetahui lebih lanjut tentang bot kami dan menambahkannya ke pelayan anda dari [Wiki Bot Discord SeaVoice](https://wiki.seasalt.ai/seavoice/discord/1-intro-discord-bot/). Jangan ragu juga untuk menyertai [Pelayan Discord SeaVoice Rasmi](https://discord.gg/dfAYfwBQ) kami.
+Jika anda belum mencuba bot SeaVoice, anda boleh mengetahui lebih lanjut tentang bot kami dan menambahkannya ke pelayan anda dari [Wiki Bot Discord SeaVoice](https://seameet.ai/ms/desktop-app/wiki/discord/seavoice-for-discord/). Jangan ragu juga untuk menyertai [Pelayan Discord SeaVoice Rasmi](https://discord.gg/VgAWg3c7rU) kami.
 
 <center>
 <iframe src="https://discordapp.com/widget?id=919037515514654721&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
