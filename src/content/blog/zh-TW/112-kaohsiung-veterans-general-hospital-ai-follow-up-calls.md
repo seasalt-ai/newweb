@@ -1,7 +1,7 @@
 ---
 title: 高雄榮總 AI 語音關懷電話上線，Omni Octo 陪伴病人出院返家
 description: 由 Seasalt.ai 打造的 AI 語音智能體致電出院病人，依院方衛教單張回答照護問題，來電也將加入 Whoscall 認證名稱。
-publishDate: '2027-01-01'
+publishDate: '2026-12-30'
 author: Xuchen Yao
 image:
   url: /images/blog/112-kaohsiung-veterans-general-hospital-ai-follow-up-calls.png
@@ -13,7 +13,7 @@ tags:
 - 出院關懷
 - Whoscall
 lang: zh-tw
-draft: true
+draft: false
 url: /blog/112-kaohsiung-veterans-general-hospital-ai-follow-up-calls
 ---
 

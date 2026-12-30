@@ -1,7 +1,7 @@
 ---
 title: 'Kaohsiung Veterans General Hospital Calls Discharged Patients with Omni Octo'
 description: An AI voice agent built by Seasalt.ai calls patients after they go home, answers care questions from the hospital's own leaflets, and will carry a Whoscall verified caller name.
-publishDate: '2027-01-01'
+publishDate: '2026-12-30'
 author: Xuchen Yao
 image:
   url: /images/blog/112-kaohsiung-veterans-general-hospital-ai-follow-up-calls.png
@@ -13,7 +13,7 @@ tags:
 - Post-Discharge Care
 - Whoscall
 lang: en
-draft: true
+draft: false
 url: /blog/112-kaohsiung-veterans-general-hospital-ai-follow-up-calls
 ---
 
