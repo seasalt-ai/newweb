@@ -577,7 +577,7 @@ const OmniChannelCalculator = ({ lang, translations }: Props) => {
           {/* CTA */}
           <div className="mt-8 space-y-3">
             <a
-              href="https://seax.seasalt.ai/signup"
+              href="https://agent.omniocto.com/signup"
               className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-lg transition-colors text-center inline-block break-words hyphens-auto"
             >
               {getText('seax.pricing.omniCalculator.cta.start', 'Sign Up Now')}

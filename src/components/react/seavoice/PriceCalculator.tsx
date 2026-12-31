@@ -301,7 +301,7 @@ const PriceCalculator: React.FC<PriceCalculatorProps> = ({ lang, translations })
 
               <div className="space-y-3">
                 <a
-                  href={planType === 'inbound' ? 'https://chat.seasalt.ai/signup' : 'https://seax.seasalt.ai/signup'}
+                  href="https://agent.omniocto.com/signup"
                   target="_blank"
                   rel="noopener noreferrer"
                   className={`w-full py-4 px-6 rounded-lg font-semibold text-white text-center inline-block transition-all transform hover:scale-105 ${planType === 'inbound' ? 'bg-teal-600 hover:bg-teal-700' : 'bg-blue-600 hover:bg-blue-700'

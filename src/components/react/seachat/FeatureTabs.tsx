@@ -304,7 +304,7 @@ const FeatureTabs: React.FC<FeatureTabsProps> = ({ lang, translations }) => {
               </div>
 
               <div className="flex flex-col sm:flex-row gap-4">
-                <a href="https://chat.seasalt.ai/gpt/signup" className="bg-teal-500 hover:bg-teal-600 text-white px-8 py-3 rounded-lg font-semibold transition-all transform hover:scale-105 inline-block text-center">
+                <a href="https://agent.omniocto.com/signup" className="bg-teal-500 hover:bg-teal-600 text-white px-8 py-3 rounded-lg font-semibold transition-all transform hover:scale-105 inline-block text-center">
                   {getText('seachat.featureTabs.content.agentChat.tryFeature', 'Try This Feature')}
                 </a>
               </div>
