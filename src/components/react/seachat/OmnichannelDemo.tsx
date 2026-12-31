@@ -433,7 +433,7 @@ const OmnichannelDemo: React.FC<OmnichannelDemoProps> = ({
 
                 {/* Integration Button */}
                 <a
-                  href="https://chat.seasalt.ai/gpt/signup"
+                  href="https://agent.omniocto.com/signup"
                   className="w-full bg-gradient-to-r from-blue-600 to-teal-500 hover:from-blue-700 hover:to-teal-600 text-white py-3 px-6 rounded-lg font-semibold transition-colors flex items-center justify-center space-x-2 block"
                 >
                   <span>
@@ -626,7 +626,7 @@ const OmnichannelDemo: React.FC<OmnichannelDemoProps> = ({
 
           <div className="text-center mt-8">
             <a
-              href="https://chat.seasalt.ai/gpt/signup"
+              href="https://agent.omniocto.com/signup"
               className="inline-block bg-white text-blue-600 hover:bg-gray-100 px-8 py-3 rounded-lg font-semibold transition-colors"
             >
               {getText(

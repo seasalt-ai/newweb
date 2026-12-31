@@ -14,8 +14,8 @@ export const getMeetingUrl = (language: string): string => {
 };
 
 // Other external URLs can be added here as needed
-export const SIGNUP_URL = "https://seax.seasalt.ai/signup";
-export const LOGIN_URL = "https://seax.seasalt.ai/login";
+export const SIGNUP_URL = "https://agent.omniocto.com/signup";
+export const LOGIN_URL = "https://agent.omniocto.com/";
 
 // Social media URLs
 export const SOCIAL_URLS = {

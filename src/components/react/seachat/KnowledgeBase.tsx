@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { FileText, Upload, Image, FileSpreadsheet, Globe, Video, Plus, X } from 'lucide-react';
 import { useTranslation, type SupportedLanguage } from '../../../i18n/helpers';
 import { useTranslationUtils } from '../../../i18n/translationUtils';
+import { openOmniOctoNotice } from '../../../utils/omniOctoNotice';
 
 interface KnowledgeBaseProps {
   lang: SupportedLanguage;
@@ -180,9 +181,9 @@ const KnowledgeBase = ({ lang, translations }: KnowledgeBaseProps) => {
               
               <div className="p-6">
                 <div className="border-2 border-dashed border-gray-300 rounded-lg p-8 text-center mb-6 hover:border-teal-400 transition-colors cursor-pointer"
-                  onClick={() => window.open('https://chat.seasalt.ai/gpt/signup', '_blank')}
+                  onClick={() => openOmniOctoNotice()}
                   onDragOver={e => { e.preventDefault(); e.stopPropagation(); }}
-                  onDrop={e => { e.preventDefault(); window.open('https://chat.seasalt.ai/gpt/signup', '_blank'); }}
+                  onDrop={e => { e.preventDefault(); openOmniOctoNotice(); }}
                 >
                   <Upload className="w-12 h-12 text-gray-400 mx-auto mb-4" />
                   <p className="text-gray-600 mb-2">
@@ -248,9 +249,9 @@ const KnowledgeBase = ({ lang, translations }: KnowledgeBaseProps) => {
               
               <div className="p-6">
                 <div className="border-2 border-dashed border-teal-300 rounded-xl p-12 text-center mb-6 bg-teal-50"
-                  onClick={() => window.open('https://chat.seasalt.ai/gpt/signup', '_blank')}
+                  onClick={() => openOmniOctoNotice()}
                   onDragOver={e => { e.preventDefault(); e.stopPropagation(); }}
-                  onDrop={e => { e.preventDefault(); window.open('https://chat.seasalt.ai/gpt/signup', '_blank'); }}
+                  onDrop={e => { e.preventDefault(); openOmniOctoNotice(); }}
                 >
                   <Upload className="w-16 h-16 text-teal-500 mx-auto mb-4" />
                   <h4 className="text-xl font-semibold text-gray-900 mb-2">
@@ -260,7 +261,7 @@ const KnowledgeBase = ({ lang, translations }: KnowledgeBaseProps) => {
                     {getText('seachat.knowledgeBase.uploadModal.dropzone.description', 'Support for PDF, Word, Excel, images, and more')}
                   </p>
                   <button className="bg-teal-500 hover:bg-teal-600 text-white px-6 py-3 rounded-lg font-medium transition-colors"
-                    onClick={e => { e.stopPropagation(); window.open('https://chat.seasalt.ai/gpt/signup', '_blank'); }}
+                    onClick={e => { e.stopPropagation(); openOmniOctoNotice(); }}
                   >
                     {getText('seachat.knowledgeBase.uploadModal.dropzone.button', 'Select Files')}
                   </button>

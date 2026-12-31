@@ -14,8 +14,8 @@ export const seaxConfig: ProductConfig = {
     gradientTo: '#06b6d4', // cyan-500
   },
   baseUrl: '/seax',
-  signInUrl: 'https://seax.seasalt.ai/signin',
-  signUpUrl: 'https://seax.seasalt.ai/signup',
+  signInUrl: 'https://agent.omniocto.com/',
+  signUpUrl: 'https://agent.omniocto.com/signup',
   wikiUrl: (language: string) => {
     const wikiLanguage = (language === 'zh-TW' || language === 'zh-CN') ? 'zh' : 'en';
     return `https://wiki.seasalt.ai/${wikiLanguage}/seax/seax-omni/seax-intro/`;
@@ -48,8 +48,8 @@ export const seachatConfig: ProductConfig = {
     gradientTo: '#06b6d4', // cyan-500
   },
   baseUrl: '/seachat',
-  signInUrl: 'https://chat.seasalt.ai/signin',
-  signUpUrl: 'https://chat.seasalt.ai/signup',
+  signInUrl: 'https://agent.omniocto.com/',
+  signUpUrl: 'https://agent.omniocto.com/signup',
   wikiUrl: (language: string) => {
     const wikiLanguage = (language === 'zh-TW' || language === 'zh-CN') ? 'zh' : 'en';
     return `https://wiki.seasalt.ai/${wikiLanguage}/seachat/seachat-intro`;

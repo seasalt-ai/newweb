@@ -3,6 +3,7 @@ import "../styles/global.css";
 import VersionManager from "../components/versions/VersionManager.astro";
 import SEO from "../components/SEO.astro";
 import OmnioctoWidget from "../components/OmnioctoWidget.astro";
+import OmniOctoNotice from "../components/OmniOctoNotice.astro";
 
 export interface Props {
 	title: string;
@@ -145,6 +146,7 @@ const {
 		/>
 		<!-- Channel buttons + Omniocto chat widget -->
 		<OmnioctoWidget />
+		<OmniOctoNotice />
 		<style is:global>
 			html {
 				font-family: system-ui, sans-serif;

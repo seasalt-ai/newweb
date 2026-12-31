@@ -150,7 +150,7 @@ const Hero = ({ lang, translations, translations_obj }: HeroProps) => {
               </a>
 
               <a
-                href="https://seax.seasalt.ai/signup"
+                href="https://agent.omniocto.com/signup"
                 className="bg-white text-gray-900 px-8 py-4 rounded-lg font-semibold hover:bg-gray-50 transition-colors flex items-center justify-center space-x-2 shadow-lg hover:shadow-xl border"
               >
                 <Play className="w-5 h-5" />

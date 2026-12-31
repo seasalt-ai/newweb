@@ -3,6 +3,7 @@ import '../styles/global.css';
 import SEO from '../components/SEO.astro';
 import VersionManager from '../components/versions/VersionManager.astro';
 import OmnioctoWidget from '../components/OmnioctoWidget.astro';
+import OmniOctoNotice from '../components/OmniOctoNotice.astro';
 
 export interface Props {
 	seoData: {
@@ -80,6 +81,7 @@ const {
 		</div>
 		<!-- Omniocto chat widget -->
 		<OmnioctoWidget />
+		<OmniOctoNotice />
 	</body>
 </html>
 
